@@ -23,11 +23,11 @@ image::/bpi_jc10/jc10_2_261127.png[jc10_2_261127.png, width=1000px]
 . Double-click FortiorTechServoStudio.exe to open it, then in the navigation sidebar click the “Connect” submenu;
 . Set the connection type to CAN and select the corresponding CAN device, set the communication protocol to CAN FD, the arbitration-phase bit rate to 1 Mbit/s and the data-phase bit rate to 5 Mbit/s; (Note: the host software supports CAN devices from PCAN, VCICAN, ZLGCAN and so on, of which PCAN and ZLGCAN support CAN FD)
 +
-
+image::/bpi_jc10/jc10_3_261127.png[jc10_3_261127.png, width=1000px]
 
 . Click the “Connect” button to establish the communication link.
 +
-image::/bpi_jc10/jc10_3_261127.png[jc10_3_261127.png, width=1000px]
+image::/bpi_jc10/jc10_4_261127.png[jc10_4_261127.png, width=1000px]
 
 == Importing Parameters
 
@@ -36,11 +36,11 @@ When using the servo drive module for the first time, import the parameter file 
 . In the navigation sidebar, click the “Backup & Restore” submenu;
 . Click “Import Parameters” and select the .rpc file provided with this document. After a short wait, the “Parameters imported successfully” dialog box appears;
 +
-image::/bpi_jc10/jc10_4_261127.png[jc10_4_261127.png, width=1000px]
+image::/bpi_jc10/jc10_5_261127.png[jc10_5_261127.png, width=1000px]
 
 . In the toolbar at the top, click the “Save” button to save the parameters to the drive Flash.
 +
-image::/bpi_jc10/jc10_5_261127.png[jc10_5_261127.png, width=1000px]
+image::/bpi_jc10/jc10_6_261127.png[jc10_6_261127.png]
 
 == Finding the Phase Angle
 
