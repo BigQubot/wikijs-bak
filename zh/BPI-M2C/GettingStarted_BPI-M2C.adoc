@@ -96,6 +96,8 @@ ip addr show eth0
 ip route
 ```
 
+image::/bpi-m2c/bpi-m2c_check_ethernet_1.jpg[bpi-m2c_check_ethernet_1.jpg]
+
 要手动请求新的 DHCP 地址，请运行以下命令：
 
 ```
@@ -108,6 +110,8 @@ cat /sys/class/net/eth0/operstate
 cat /sys/class/net/eth0/speed
 cat /sys/class/net/eth0/duplex
 ```
+
+image::/bpi-m2c/bpi-m2c_check_ethernet_2.jpg[bpi-m2c_check_ethernet_2.jpg]
 
 == Wi-Fi
 
