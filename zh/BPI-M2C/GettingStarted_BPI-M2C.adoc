@@ -322,6 +322,8 @@ cat "$zone/temp" 2>/dev/null
 done
 ```
 
+image::/bpi-m2c/bpi-m2c_check_temp.jpg[bpi-m2c_check_temp.jpg]
+
 对于大多数节点，数值以千分之一摄氏度为单位（例如 45000 表示约 45 °C）；具体含义请参考每个节点关联的 type。
 
 == USB
