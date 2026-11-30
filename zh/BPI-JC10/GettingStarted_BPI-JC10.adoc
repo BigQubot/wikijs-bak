@@ -8,13 +8,13 @@ TIP: 邵峰科技 FU7512L 设计 : link:/en/BPI-JC10/BananaPi_BPI-JC10[Banana Pi
 
 主电源接通前，请再次确认电源线正负向是否正确连接。
 
-image::/bpi_jc10/jc_connecting_261127.png[jc_connecting_261127.png, width=800px]
+image::/bpi_jc10/jc10_1_261127.png[jc10_1_261127.png, width=800px]
 
 = 试运行调试
 
 试运行调试使用上位机软件FortiorTechServoStudio。
 
-image::/bpi_jc10/jc10_software_261127.png[jc10_software_261127.png, width=1000px]
+image::/bpi_jc10/jc10_2_261127.png[jc10_2_261127.png, width=1000px]
 
 == 通信连接
 
@@ -24,11 +24,11 @@ image::/bpi_jc10/jc10_software_261127.png[jc10_software_261127.png, width=1000px
 . 连接类型选择CAN，选择相应的CAN设备，通信协议选择CANFD,仲裁域波特率选择1MBit/s，数据域波特率选择5MBit/s；(注：上位机支持PCAN、VCICAN、ZLGCAN等CAN连接设备，其中PCAN 、ZLGCAN 支持CANFD
 )
 +
-image::/bpi_jc10/jc10_communication_261127.png[jc10_communication_261127.png, width=1000px]
+image::/bpi_jc10/jc10_3_261127.png[jc10_3_261127.png, width=1000px]
 
 . 点击“连接”按钮，实现通信连接。
 +
-image::/bpi_jc10/jc10_communication1_261127.png[jc10_communication1_261127.png, width=1000px]
+image::/bpi_jc10/jc10_4_261127.png[jc10_4_261127.png, width=1000px]
 
 == 导入参数
 
