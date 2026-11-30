@@ -336,6 +336,8 @@ lsusb
 lsblk
 ```
 
+image::/bpi-m2c/bpi-m2c_check_usb.jpg[bpi-m2c_check_usb.jpg]
+
 挂载 U 盘的示例：
 
 ```
@@ -345,6 +347,8 @@ ls -la /mnt/usb
 sync
 umount /mnt/usb
 ```
+
+
 
 [CAUTION]
 ====
