@@ -125,7 +125,7 @@ ps | grep -E '[h]ostapd|[w]pa_supplicant'
 检查当前工作模式：
 
 ```
-iw dev wlan0 info
+ip addr show wlan0
 wpa_cli -i wlan0 status 2>/dev/null
 ```
 
