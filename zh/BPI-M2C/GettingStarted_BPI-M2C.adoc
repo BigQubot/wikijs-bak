@@ -263,6 +263,8 @@ pactl list short modules | grep bluetooth
 ssh root@xxx.xxx.xxx.xxx
 ```
 
+image::/bpi-m2c/bpi-m2c_check_ssh.jpg[bpi-m2c_check_ssh.jpg]
+
 首次连接时，将显示主机指纹。验证地址正确后，输入 `yes`。
 
 [IMPORTANT]
@@ -280,6 +282,8 @@ ip addr show eth0
 ps | grep '[s]shd'
 netstat -lnt 2>/dev/null | grep ':22'
 ```
+
+image::/bpi-m2c/bpi-m2c_check_ssh_1.jpg[bpi-m2c_check_ssh_1.jpg]
 
 如果 SSH 服务未运行，你可以尝试从串口控制台终端启动它：
 
