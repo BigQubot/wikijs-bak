@@ -4,7 +4,7 @@ image::/bpi-m2c/m2c_banner_en.jpg[m2c_banner_en.jpg, width=1000px]
 
 The BPI-M2C is a high-performance ARM single-board computer (SBC) from Banana Pi, powered by the UNISOC UIS7885 SoC. It is designed for applications such as 5G communications, edge computing, artificial intelligence, machine vision, smart terminals, and embedded human-machine interfaces (HMI).
 
-Built on a 6nm process, the UIS7885 features an octa-core architecture—comprising four high-performance Arm Cortex-A76 cores and four energy-efficient Arm Cortex-A55 cores—with a shared 3MB L3 cache. It supports Arm Neon SIMD/VFP instructions and integrates a Mali-G57 GPU, an IMG AX3596 NPU, a VDSP, an ISP, and hardware-based video encoding/decoding units. The BPI-M2C comes equipped with 4 GiB of LPDDR4X RAM and 128 GB of eMMC storage. Its interface suite includes support for MicroSD, PCIe Gigabit Ethernet, Wi-Fi, Bluetooth, GNSS, HDMI, MIPI-DSI, MIPI-CSI, USB, and a 40-pin expansion header.
+Built on a 6nm process, the UIS7885 features an octa-core architecture—comprising four high-performance Arm Cortex-A76 cores and four energy-efficient Arm Cortex-A55 cores—with a shared 3MB L3 cache. It supports Arm Neon SIMD/VFP instructions and integrates a Mali-G57 GPU, an IMG AX3596 NPU, a VDSP, an ISP, and hardware-based video encoding/decoding units. The BPI-M2C comes equipped with 4 GiB of LPDDR4X RAM and 64 GB of eMMC storage. Its interface suite includes support for MicroSD, PCIe Gigabit Ethernet, Wi-Fi, Bluetooth, GNSS, HDMI, MIPI-DSI, MIPI-CSI, USB, and a 40-pin expansion header.
 
 Compared to typical entry-level development boards, the BPI-M2C places a greater emphasis on high-performance computing, 5G platform capabilities, on-device AI, camera ISP, and multimedia processing. It is well-suited for development projects that require an integrated solution for computing, connectivity, display, and vision-based tasks. 
 
@@ -15,7 +15,7 @@ Compared to typical entry-level development boards, the BPI-M2C places a greater
 - IMG AX3596 NPU (up to 988 MHz)
 - VDSP (Vision/Signal Processing Unit) (up to 1014 MHz)
 - 4 GiB LPDDR4X RAM
-- 128 GB eMMC, with support for MicroSD
+- 64 GB eMMC, with support for MicroSD
 - Gigabit Ethernet
 - Wi-Fi 5 (dual-band: 2.4 GHz, 5 GHz) / Bluetooth 5
 - Software/driver support for GNSS and FM
@@ -61,7 +61,7 @@ image::/bpi-m2c/m2c_interface_2000_en_261126.jpg[m2c_interface_2000_en_261126.jp
 
 |Memory |4 GiB LPDDR4X
 
-|Storage |128 GB eMMC; supports MicroSD; SoC supports eMMC 5.1 HS400/UFS 3.1
+|Storage |64 GB eMMC; supports MicroSD; SoC supports eMMC 5.1 HS400/UFS 3.1
 
 |Wired Network |1 × Gigabit Ethernet; supports PoE (Power over Ethernet) via an external PoE module
 
