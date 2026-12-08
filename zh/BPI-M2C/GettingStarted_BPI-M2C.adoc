@@ -25,16 +25,6 @@ TIP: 更多信息请访问： link:/zh/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2
 
 == 使用 SD 卡安装镜像（方法一）
 
-使用 balenaEtcher 工具烧录 SD 卡镜像。
-
-. 下载 SD 卡镜像。（可以选择 .zip、.xz、.gz 和 .bz2 等格式；但像 .tar.gz 或 .tar.xz 这种复合压缩包必须先解压。）
-. 使用 SDFormatter 工具格式化 TF 卡。
-. 打开 balenaEtcher，选择你要烧录的镜像文件，选择你的 TF 卡，然后点击开始烧录。（请务必确保选择了正确的 TF 卡。）
-
-image::/picture/etcher.jpg[etcher.jpg]
-
-== 使用 SD 卡安装镜像（方法二）
-
 使用 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]工具刷写pac包
 
 . 下载 SD 镜像文件（如果是一个压缩归档文件，请解压）。
@@ -103,7 +93,7 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
-== 使用 SD 卡安装镜像（方法三）
+== 使用 SD 卡安装镜像（方法二）
 
 使用 https://imager.armbian.com/#downloads[Armbian Image] 工具刷写 img 镜像
 
