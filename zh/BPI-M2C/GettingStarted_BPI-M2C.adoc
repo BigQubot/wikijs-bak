@@ -92,8 +92,6 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_4.jpg[bpi-m2c-flash-sd-2_4.jpg]
 . 点击“backup” ，然后勾选“NV_NR”、“ProdNV”和“PhaseCheck”。
 +
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_5.jpg[bpi-m2c-flash-emmc-2_5.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_6.jpg[bpi-m2c-flash-sd-2_6.jpg]
 
 . 长按刷机按键接type-c接口点击“开始”。
 +
@@ -107,7 +105,7 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
 == 使用 SD 卡安装镜像（方法三）
 
-需要准备：读卡器、  卡、Windows系统电脑。
+需要准备：读卡器、 TF 卡、Windows系统电脑。
 
 使用 https://imager.armbian.com/#downloads[Armbian Image] 工具刷写 img 镜像
 
