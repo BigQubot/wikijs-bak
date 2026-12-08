@@ -18,16 +18,6 @@ TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 
 == Install Image with SD-1
 
-Use the balenaEtcher tool to flash the SD image.
-
-. Download the SD image. (Formats such as .zip, .xz, .gz, and .bz2 can be selected directly; however, compound archives like .tar.gz or .tar.xz must be extracted first.)
-. Format the TF card using the SDFormatter tool.
-. Open balenaEtcher, select the image file you wish to flash, choose your TF card, and click to begin the flashing process. (Be careful to ensure you have selected the correct TF card.)
-
-image::/picture/etcher.jpg[etcher.jpg]
-
-== Install Image with SD-2
-
 Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
 . Download the SD image. (If it is a compressed archive, please extract it beforehand.)
@@ -95,7 +85,7 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
-== Install Image with SD-3
+== Install Image with SD-2
 
 Use the https://imager.armbian.com/#downloads[Armbian Image] tool to flash the img image.
 
