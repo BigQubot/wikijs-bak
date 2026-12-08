@@ -107,7 +107,7 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
 == 使用 SD 卡安装镜像（方法三）
 
-需要准备：读卡器、 SD 卡、Windows系统电脑。
+需要准备：读卡器、  卡、Windows系统电脑。
 
 使用 https://imager.armbian.com/#downloads[Armbian Image] 工具刷写 img 镜像
 
@@ -119,7 +119,7 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager1.jpg[bpi-m2c-flash-sd-2_armbia
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager2.jpg[bpi-m2c-flash-sd-2_armbian_imager2.jpg]
 
-. 选择您的 SD 卡进行烧录
+. 选择您的 TF 卡进行烧录
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager3.jpg[bpi-m2c-flash-sd-2_armbian_imager3.jpg]
 +
