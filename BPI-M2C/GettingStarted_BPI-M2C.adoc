@@ -158,7 +158,7 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
 
-. Click "Settings", then click "Main Page", and check only "FDL1", "FDL2", "NV_NR", and "ProdNV".
+. Click "Settings", then click "Main Page", and check only "FDL1", "FDL2", "NV_NR", and "ProdNV". (The corresponding file for "NV_NR" is "QogirN6Pro_PS_lic_CT_POS_7885_Customer_nvitem_COM29.bin", and the corresponding file for "ProdNV" is "prodnv_COM29").
 +
 image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
 
@@ -166,7 +166,7 @@ image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
 +
 image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
 
-. Click "Flash Operations", then check the boxes for "Active Write Flash", manually add "miscdata" and its corresponding backup file, and check the box for the added row.
+. Click "Flash Operations", then check the boxes for "Active Write Flash", manually add "miscdata" and its corresponding backup file, and check the box for the added row.(The corresponding file for "miscdata" is "miscdata_COM29.bin").
 +
 image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
 
