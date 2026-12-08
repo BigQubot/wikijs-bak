@@ -63,10 +63,37 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 == Install Image with eMMC
 
-. xxx
-. xxx
-. xxx
-. xxx
+Use the ResearchDownload tool to flash the PAC package.
+
+. Download the SD image file (if it is a compressed archive, please extract it first).
+
+. Set the BootStrap switch on the back of the development board to the "1" position.
+
+. Open the tool and click "Load packet", then select the PAC package you want to flash.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. Click "Settings," then click "Options," and check the boxes for "Repartition," "Keep Charge," and "Power Off."
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_4.jpg[bpi-m2c-flash-sd-2_4.jpg]
+
+. Click "backup", and then check the boxes for "NV_NR", "ProdNV", and "PhaseCheck".
++
+image::/bpi-m2c/bpi-m2c-flash-emmc-2_5.jpg[bpi-m2c-flash-emmc-2_5.jpg]
+
+. Long-press the flashing button, connect the Type-C cable, and click "Start".
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_7.jpg[bpi-m2c-flash-sd-2_7.jpg]
+
+. Wait for the flashing process to complete.
++
+image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
 == Back up files such as NV data
 
