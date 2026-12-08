@@ -144,7 +144,7 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
 +
 image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
 
-. 点击 “Flash Operations”, 然后勾选“Active Read Flash”、“nr_fixnv1”、“prodnv”和“miscdata”。
+. 点击 “Flash Operations”, 然后勾选“Active Read Flash”、“nr_fixnv1”、“prodnv”和“miscdata”。（nr_fixnv1需要修改size改为0x1800000）
 +
 image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
 
