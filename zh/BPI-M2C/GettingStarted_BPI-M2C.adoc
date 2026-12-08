@@ -158,7 +158,7 @@ image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
 +
 image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
 
-. 备份后的文件可以在刷机工具所在目录的 ReadFlash 文件夹中。
+. 备份后的文件可以在刷机工具所在目录的 ReadFlash 文件夹中查看。
 +
 image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
 
@@ -184,7 +184,7 @@ image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
 +
 image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
 
-. 点击 "Flash Operations"，然后勾选“Active Write Flash”，并手动添加 miscdata 及对应的备份文件，并勾选添加的行。（添加的对应的文件为上面备份的文件）
+. 点击 "Flash Operations"，然后勾选“Active Write Flash”，并手动添加 miscdata 及对应的备份文件，并勾选添加的行。（）
 +
 image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
 
