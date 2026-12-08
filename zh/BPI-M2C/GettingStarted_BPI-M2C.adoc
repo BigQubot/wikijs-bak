@@ -130,7 +130,11 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager7.jpg[bpi-m2c-flash-sd-2_armbia
 
 == 备份 NV 数据等文件
 
-. 1
+打开 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]刷机工具。
+
+WARNING: 使用备份和恢复需要用到的pac包必须和M2C使用的是一样的
+
+. 点击左上角的“加载数据包”按钮，在电脑中选择你需要烧录的 pac 固件文件。
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
 +
@@ -138,23 +142,51 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
 
-. 2
+. 点击 "设置"，然后点击"Main Page"，只勾选"FDL1"和"FDL2"。
 +
 image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
+
+. 点击 “Flash Operations”, 然后勾选“Active Read Flash”、“nr_fixnv1”、“prodnv”和“miscdata”。
 +
 image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
 
-. 3
+. 等待烧录完成
 +
 image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
 
-. 4
+. 烧录完成
 +
 image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
 
-. 5
+. 备份后的文件可以在刷机工具所在目录的 ReadFlash 文件夹中。
 +
 image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
+
+== NV 数据恢复
+
+. 打开 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]刷机工具。
+
+WARNING: 使用备份和恢复需要用到的pac包必须和M2C使用的是一样的
+
+. 点击左上角的“加载数据包”按钮，在电脑中选择你需要烧录的 pac 固件文件。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. 点击 "设置"，然后点击"Main Page"，只勾选"FDL1"、"FDL2"、“NV_NR”和“ProdNV”。
++
+image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
+
+. 点击 "Backup"，取消勾选“NV_NR”、“ProdNV”和“PhaseCheck”。
++
+image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
+
+. 点击 "Flash Operations"，然后勾选“Active Write Flash”，手动添加 miscdata 及对应的备份文件，并勾选添加的行。
++
+image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
 
 == 查询系统信息
 
