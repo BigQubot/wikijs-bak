@@ -77,6 +77,34 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 . 将开发板背面的 BootStrap 开关 设置为 1 位置。
 
+. 打开工具并点击“加载数据包”，然后选择您要刷写的pac包。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. 点击 "设置"，然后点击"Options"，并勾选"Repartition"、"Keep Charge"和"Power Off"。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_4.jpg[bpi-m2c-flash-sd-2_4.jpg]
+
+. 点击“backup” ，然后勾选“NV_NR”、“ProdNV”和“PhaseCheck”（如果是第一次烧录则取消勾选）。
++
+image::/bpi-m2c/bpi-m2c-flash-emmc-2_5.jpg[bpi-m2c-flash-emmc-2_5.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_6.jpg[bpi-m2c-flash-sd-2_6.jpg]
+
+. 长按刷机按键接type-c接口点击“开始”。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_7.jpg[bpi-m2c-flash-sd-2_7.jpg]
+
+. 等待烧录完成
++
+image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
+
 == 备份 NV 数据等文件
 
 == 查询系统信息
