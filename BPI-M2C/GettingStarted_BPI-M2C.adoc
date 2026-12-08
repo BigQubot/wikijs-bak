@@ -12,13 +12,13 @@ TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 - Download tool:
 * Windows: ResearchDownload
 * Linux: Yunji
-* Or an open-source flashing tool: link:https://etcher.balena.io/[balenaEtcher]
+* Or an open-source flashing tool: link:https://imager.armbian.com/#downloads[Armbian Image]
 - link:/en/BPI-M2C/BananaPi_BPI-M2C#_system_image[Download the image] to be burned
 - Using your USB-Serial cable(3.3V TTL,Baud=921600) Connect to debug console on BPI-M2C G=GND; RX=BPI-M2C input; TX=BPI-M2C output0
 
 == Install Image with SD-1
 
-Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
+After installing the link:https://zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[DPInst] driver,Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
 . Download the SD image. (If it is a compressed archive, please extract it beforehand.)
 . Set the SD DIP switch on the back of the development board to the ON position.
