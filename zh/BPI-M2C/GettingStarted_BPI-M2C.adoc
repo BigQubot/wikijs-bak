@@ -25,7 +25,7 @@ TIP: 更多信息请访问： link:/zh/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2
 
 == 使用 SD 卡安装镜像（方法一）
 
-使用 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]工具刷写pac包
+安装 link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2FDrivers%2F34561__Driver_R4.24.2705.7z[DPlnst]驱动后，使用 link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2Fimage_download_tools%2FDownload_R27.26.2304_P1.7z[ResearchDownload]工具刷写pac包
 
 . 下载 SD 镜像文件（如果是一个压缩归档文件，请解压）。
 
