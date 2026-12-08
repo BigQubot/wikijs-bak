@@ -35,7 +35,39 @@ image::/picture/etcher.jpg[etcher.jpg]
 
 == 使用 SD 卡安装镜像（方法二）
 
+使用ResearchDownload工具刷写pac包
 
+. 下载 SD 镜像文件（如果是一个压缩归档文件，请解压）。
+
+. 将开发板背面的 SD DIP 开关设置为 ON 位置。
+
+. 打开工具并点击“加载数据包”，然后选择您要刷写的pac包。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. 点击 "设置"，然后点击"Options"，并勾选"Repartition"、"Keep Charge"和"Power Off"。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_4.jpg[bpi-m2c-flash-sd-2_4.jpg]
+
+. 点击“backup” ，然后取消勾选“NV_NR”、“ProdNV”和“PhaseCheck”。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_5.jpg[bpi-m2c-flash-sd-2_5.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_6.jpg[bpi-m2c-flash-sd-2_6.jpg]
+
+. 长按刷机按键接type-c接口点击“开始”。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_7.jpg[bpi-m2c-flash-sd-2_7.jpg]
+
+. 等待烧录完成
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_8.jpg[bpi-m2c-flash-sd-2_8.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 == 安装镜像到 eMMC
 
