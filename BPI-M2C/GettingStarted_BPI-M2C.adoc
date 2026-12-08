@@ -122,7 +122,11 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager7.jpg[bpi-m2c-flash-sd-2_armbia
 
 == Back up files such as NV data
 
-. 1
+Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
+
+WARNING: The PAC package used for backup and recovery must be exactly the same as the one used on the M2C.
+
+. Click the "Load Packet" button in the upper left corner, and select the PAC firmware file you need to flash on your computer.
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
 +
@@ -130,23 +134,60 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
 
-. 2
+. Click "Settings", then click "Main Page", and check only "FDL1" and "FDL2".
 +
 image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
+
+. Click "Flash Operations", then check "Active Read Flash", "nr_fixnv1", "prodnv", and "miscdata".
 +
 image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
 
-. 3
+. Wait for the flashing process to complete.
 +
 image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
 
-. 4
+. Flashing completed.
 +
 image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
 
-. 5
+. The backed-up files can be found in the "ReadFlash" folder in the directory where the flashing tool is located.
 +
 image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
+
+== NV Data Recovery
+
+. Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
+
+WARNING: The PAC package used for backup and recovery must be exactly the same as the one used on the M2C.
+
+. Click the "Load Packet" button in the upper left corner, and select the PAC firmware file you need to flash on your computer.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. Click "Settings", then click "Main Page", and check only "FDL1", "FDL2", "NV_NR", and "ProdNV".
++
+image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
+
+. Click "Backup", and uncheck "NV_NR", "ProdNV", and "PhaseCheck".
++
+image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
+
+. Click "Flash Operations", then check the boxes for "Active Write Flash", manually add "miscdata" and its corresponding backup file, and check the box for the added row.
++
+image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
+
+. A warning will pop up stating that the IMEI has not been backed up. Click "Yes" to continue.
++
+image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
+
+. Click "Start" and wait for the recovery to complete.
++
+image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
+
 == Query system information
 ```
 uname -a
