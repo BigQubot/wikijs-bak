@@ -39,7 +39,7 @@ image::/picture/etcher.jpg[etcher.jpg]
 
 . 下载 SD 镜像文件（如果是一个压缩归档文件，请解压）。
 
-. 将开发板背面的 SD DIP 开关设置为 ON 位置。
+. 将开发板背面的 BootStrap 开关设置为 ON 位置。
 
 . 打开工具并点击“加载数据包”，然后选择您要刷写的pac包。
 +
@@ -71,7 +71,11 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 == 安装镜像到 eMMC
 
+使用ResearchDownload工具刷写pac包
 
+. 下载 SD 镜像文件（如果是一个压缩归档文件，请解压）。
+
+. 将开发板背面的 BootStrap 开关 设置为 1 位置。
 
 == 备份 NV 数据等文件
 
