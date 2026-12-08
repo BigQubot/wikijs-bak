@@ -28,7 +28,7 @@ image::/picture/etcher.jpg[etcher.jpg]
 
 == Install Image with SD-2
 
-Use the ResearchDownload tool to flash the PAC package.
+Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
 . Download the SD image. (If it is a compressed archive, please extract it beforehand.)
 . Set the SD DIP switch on the back of the development board to the ON position.
@@ -94,6 +94,24 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_7.jpg[bpi-m2c-flash-sd-2_7.jpg]
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
+
+== Install Image with SD-3
+
+Use the https://imager.armbian.com/#downloads[Armbian Image] tool to flash the img image.
+
+. Download the SD image file.
+
+. Open the tool, click "Use custom image", and then select the img image you want to flash.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager1.jpg[bpi-m2c-flash-sd-2_armbian_imager1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager2.jpg[bpi-m2c-flash-sd-2_armbian_imager2.jpg]
+
+. Select your TF card for flashing.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager3.jpg[bpi-m2c-flash-sd-2_armbian_imager3.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager4.jpg[bpi-m2c-flash-sd-2_armbian_imager4.jpg]
 
 == Back up files such as NV data
 
