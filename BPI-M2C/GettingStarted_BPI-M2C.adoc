@@ -43,12 +43,22 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
 . Click "Settings," then click "Options," and check the boxes for "Repartition," "Keep Charge," and "Power Off."
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_4.jpg[bpi-m2c-flash-sd-2_4.jpg]
+
+. Click "backup", and then uncheck "NV_NR", "ProdNV", and "PhaseCheck".
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_5.jpg[bpi-m2c-flash-sd-2_5.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_6.jpg[bpi-m2c-flash-sd-2_6.jpg]
 
+. Long-press the flashing button, connect the Type-C cable, and click "Start".
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_7.jpg[bpi-m2c-flash-sd-2_7.jpg]
 
+. Wait for the flashing process to complete.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_8.jpg[bpi-m2c-flash-sd-2_8.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 
 == Install Image with eMMC
