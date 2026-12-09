@@ -27,6 +27,20 @@ TIP: 更多信息请访问： link:/zh/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2
 
 安装 link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2FDrivers%2F34561__Driver_R4.24.2705.7z[DPlnst]驱动后，使用 link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2Fimage_download_tools%2FDownload_R27.26.2304_P1.7z[ResearchDownload]工具刷写pac包
 
+. 下载后安装驱动
++
+image::/bpi-m2c/bpi-m2c-install-driver_1.jpg[bpi-m2c-install-driver_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-install-driver_2.jpg[bpi-m2c-install-driver_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-install-driver_3.jpg[bpi-m2c-install-driver_3.jpg]
+
+. 等待安装完成后点击完成
++
+image::/bpi-m2c/bpi-m2c-install-driver_4.jpg[bpi-m2c-install-driver_4.jpg]
+
+
+
 . 下载 pac 通用镜像文件（如果是一个压缩归档文件，请解压）。
 
 . 将开发板背面的 BootStrap 开关设置为 ON 位置。
