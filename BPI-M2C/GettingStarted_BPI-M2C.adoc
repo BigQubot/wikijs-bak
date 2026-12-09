@@ -18,7 +18,7 @@ TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 
 == Install Image with SD-1
 
-After installing the link:https://zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[DPInst] driver,Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
+After installing the link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2FDrivers%2F34561__Driver_R4.24.2705.7z[DPInst] driver,Use the link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2Fimage_download_tools%2FDownload_R27.26.2304_P1.7z[ResearchDownload] tool to flash the PAC package.
 
 . Download the SD image. (If it is a compressed archive, please extract it beforehand.)
 . Set the SD DIP switch on the back of the development board to the ON position.
