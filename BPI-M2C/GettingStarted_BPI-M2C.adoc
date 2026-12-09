@@ -20,6 +20,20 @@ TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 
 After installing the link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2FDrivers%2F34561__Driver_R4.24.2705.7z[DPInst] driver,Use the link:https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2Fimage_download_tools%2FDownload_R27.26.2304_P1.7z[ResearchDownload] tool to flash the PAC package.
 
+. Install the driver after downloading.
++
+image::/bpi-m2c/bpi-m2c-install-driver_1.jpg[bpi-m2c-install-driver_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-install-driver_2.jpg[bpi-m2c-install-driver_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-install-driver_3.jpg[bpi-m2c-install-driver_3.jpg]
+
+. Wait for the installation to complete, then click "Finish".
++
+image::/bpi-m2c/bpi-m2c-install-driver_4.jpg[bpi-m2c-install-driver_4.jpg]
+
+
+
 . Download the SD image. (If it is a compressed archive, please extract it beforehand.)
 . Set the SD DIP switch on the back of the development board to the ON position.
 . Open the tool and click "Load packet," then select the PAC package you wish to flash.
