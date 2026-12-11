@@ -28,13 +28,13 @@ TIP: link:https://docs.armsom.org/armsom-cm7s#getting-started[Getting Started BP
 
 = Hardware
 
-== Hardware Interface
+== BPI-CM7s Core board 
+
+=== Hardware Interface
 
 image::/cm7s/banana_pi_bpi-cm7s_interface.jpg[banana_pi_bpi-cm7s_interface.jpg]
 
-== Hardware Spec
-
-== Hardware Spec
+=== Hardware Spec
 
 [options="header",cols="1,5"]
 |====
@@ -80,7 +80,7 @@ ARM Mali-G610 MP4 quad-core GPU, supports OpenGL ES 1.1/2.0/3.2, OpenCL 2.2, Vul
 |====
 
 
-== BPI-CM7s core board pin definitions
+=== BPI-CM7s core board pin definitions
 
 .BPI-CM7s core board pin definitions
 [%collapsible]
@@ -397,6 +397,31 @@ ARM Mali-G610 MP4 quad-core GPU, supports OpenGL ES 1.1/2.0/3.2, OpenCL 2.2, Vul
 
 |===
 ====
+
+== BPI-CM7s-IO Base board
+
+The CM7s-IO is the IO board for the BPI-CM7s, measuring 100x79x41 mm. It's great for quickly evaluating the features of the BPI-CM7s platform, debugging peripheral drivers, and developing system prototypes. It can also serve as a reference hardware design for products like industrial gateways, edge AI inference terminals, and multimedia interactive devices, helping users smoothly transition from prototyping to mass deployment.
+
+=== Hardware Specs
+
+The CM7s-IO board is an expansion board designed specifically for the CM7s computing module, aimed at helping with system and embedded board development.
+
+* 1x HDMI output, 1x Type-C (DP) output
+* 4× USB 3.0 Type-A (expanded by an RTS5411S USB hub and sharing its upstream link)
+* Supports Gigabit Ethernet RJ45
+* Firmware flashing and device mode via USB Type-C
+* GPIO: 40-pin header
+* Power connector: DC barrel jack for 12V power input
+* Expansion: M.2 (M key, PCIe 2.1 ×1), microSD
+* MIPI DSI: 1x 4-lane MIPI DSI, supports up to 4K@60fps (x4)
+* MIPI CSI0: 1x 4-lane MIPI CSI, up to 2.5Gbps per lane
+* MIPI CSI1: 1x 2-lane MIPI CSI, up to 2.5Gbps per lane
+* Others: HPOUT, FAN, VRTC
+* Dimensions: 100 x 79 x 1.6 mm (3.94 × 3.11 × 0.06 inches)
+* Weight: 60g
+
+
+
 
 = Development
 
