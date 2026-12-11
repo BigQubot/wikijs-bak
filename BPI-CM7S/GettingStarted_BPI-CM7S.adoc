@@ -1,0 +1,36 @@
+= Preparation for getting started
+
+Before you start using the ArmSoM-CM7s-IO product, please get the following items ready
+
+== Tool Preparation
+* Power supply
+* System Installation (Choose One)
+** Onboard eMMC startup
+*** Flashing the USB Type-C cable, use a 12V power adapter to supply power to the motherboard; to write an image from the CM7s-IO Type-C port to the CM7s, you need to connect the CM7s-IO and PC with a USB Type-C cable, and at the same time use the 12V power adapter to power the CM7s-IO through its DC port.
+** MicroSD card/TF card boots
+*** MicroSD card/TF card, Class 10 or above, at least 8GB SDHC, and card reader
+*** Here are the high-speed TF cards tested and verified by the ArmSoM team
+**** SanDisk 32GB TF (MicroSD) Dashcam & Security Monitoring Dedicated Storage Card (Recommended for Long-Term Operation)
+**** SanDisk 32GB TF (MicroSD) Storage Card for Dashcams & Security Monitoring (Recommended for Long-Term Use)
+**** SanDisk TF 8GB Class10 microSD
+**** SanDisk TF 128G Class10 microSD XC TF 128G 48MB/S
+
+You can set up the CM7s as an interactive computer with a desktop, or as a headless computer that can only be accessed over the network. To set up the CM7s as a headless computer, you'll configure the hostname, user account, network connection, and SSH during the initial OS installation. If you want to use the CM7s directly, you'll need the following extra accessories:
+
+== Optional options
+
+* Keyboard & Mouse
+* HDMI monitor and HDMI cable
+* Ethernet cable
+* Camera module
+** For the 4-lane camera, we recommend the camera-module1 module (OV13850).
+** For a two-lane IMX219 camera, use Raspberry Pi Camera Module 2 or ArmSoM Camera Module 2.
+* LCD display
+** We recommend Display 10 HD.
+* 3.5mm wired headphones.
+
+== Power supply
+
+Supports DC 12V power adapter, 2.5mm
+
+= Choose Burning Method
