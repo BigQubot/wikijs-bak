@@ -1,20 +1,41 @@
-= BPI-PAC-K1 产品介绍
+= BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器 产品介绍
 
 
 TIP: 进迭时空 K1 RISC-V link:/zh/BPI-F3/BananaPi_BPI-F3[香蕉派 BPI-F3] AI 单板计算机 +
 进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 计算机模组 +
-进迭时空 K1 RISC-V link:/zh/BPI-PAC-K1/BananaPi_BPI-PAC-K1[香蕉派 BPI-PAC-K1] 工业控制网关
+进迭时空 K1 RISC-V link:/zh/BPI-PAC-K1/BananaPi_BPI-PAC-K1[香蕉派 BPI-PAC-K1] 边缘侧工业控制+物联网融合应用控制器（PAC）
 
 
-== 关于进迭时空（SpacemiT）K1 8 核 RISC-V 芯片介绍
+== 关于香蕉派 BPI-CM6 核心板
 
-SpacemiT K1是一款八核64位RISC-V AI CPU。基于RISC-V开放指令集架构，致力于打造更节能、更通用的AI处理器平台，推动全球开源、开放生态计算能力建设。
-
-SpacemiT K1主要用于单板计算机、网络存储、云计算机、智能机器人、工业控制、边缘计算机等。
+BPI-CM6 是基于SpacemiT K1设计的核心板，主要用于单板计算机、网络存储、云计算机、智能机器人、工业控制、边缘计算机等。相关资料参见以下链接：
 
 TIP: link:/zh/BPI-F3/SpacemiT_K1[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片介绍] +
 link:/zh/BPI-F3/SpacemiT_K1_datasheet[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片规格] +
 link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者中心]
+
+== 关于香蕉派 BPI-PAC-K1 
+BPI-PAC-K1 是基于BPI-CM6核心板设计的嵌入式工业控制计算机，面向边缘侧工业控制+物联网融合需求，具有灵活的IO扩展能力与工业控制软件的整合能力
+
+
+== 主要硬件特点
+* 进迭时空8核RISC-V芯片，CPU集成2.0 TOPs AI算力
+* 4GB LPDDR4内存(支持可选,4,8,16GB)
+* 16GB eMMC存储
+* 1x SDIO RTL8852BS Wifi6 /BT5.2模块
+* 1x Integrates RTL8211F PHY
+* 5-lane PCIE2.1 扩展能力接口
+* 1x USB 3.0 + 2x USB 2.0 接口
+* 1x HDMI 1.4 接口
+* 1x MIPI DSI 显示接口
+* 3x MIPI CSI 摄像头接口
+* 1x RGMII 接口
+* 10x UART 串口接口
+* 尺寸: 40x55MM
+* 运行温度: -40°C to 85°C
+
+== 关于BPI-PAC-K1 边缘侧工业控制+物联网融合智能控制器
+
 
 == 主要特点
 
