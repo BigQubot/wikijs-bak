@@ -1,3 +1,69 @@
-== header
+= BPI-PAC-K1 产品介绍
 
-content
+
+TIP: 进迭时空 K1 RISC-V link:/zh/BPI-F3/BananaPi_BPI-F3[香蕉派 BPI-F3] AI 单板计算机 +
+进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 计算机模组
+
+== 关于进迭时空（SpacemiT）K1 8 核 RISC-V 芯片介绍
+
+SpacemiT K1是一款八核64位RISC-V AI CPU。基于RISC-V开放指令集架构，致力于打造更节能、更通用的AI处理器平台，推动全球开源、开放生态计算能力建设。
+
+SpacemiT K1主要用于单板计算机、网络存储、云计算机、智能机器人、工业控制、边缘计算机等。
+
+TIP: link:/zh/BPI-F3/SpacemiT_K1[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片介绍] +
+link:/zh/BPI-F3/SpacemiT_K1_datasheet[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片规格] +
+link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者中心]
+
+== 主要特点
+
+* 进迭时空8核RISC-V芯片，CPU集成2.0 TOPs AI算力
+* 4GB LPDDR4内存(支持可选,4,8,16GB)
+* 16GB eMMC存储
+* 1x SDIO RTL8852BS Wifi6 /BT5.2模块
+* 1x Integrates RTL8211F PHY
+* 5-lane PCIE2.1 扩展能力接口
+* 1x USB 3.0 + 2x USB 2.0 接口
+* 1x HDMI 1.4 接口
+* 1x MIPI DSI 显示接口
+* 3x MIPI CSI 摄像头接口
+* 1x RGMII 接口
+* 10x UART 串口接口
+* 尺寸: 40x55MM
+* 运行温度: -40°C to 85°C
+
+== 应用方向
+
+== 快速上手
+
+TIP: link:/zh/BPI-PAC-K1/GettingStarted_BPI-PAC-K1[BPI-PAC-K1 快速上手开发]
+
+= 硬件
+
+== 硬件接口示意图
+
+== 硬件规格
+
+== BPI-PAC-K1 产品图集
+
+== BPI-PAC-K1  Block Diagram
+
+== BPI-PAC-K1  PIN定义
+
+= BPI-CM6 IO 接口板
+
+== IO 接口板硬件规格
+
+== GPIO 定义
+
+= 开发
+
+== 软件源代码
+
+== 参考资料
+
+= 系统镜像
+
+= 问答
+
+= 样品购买
+
