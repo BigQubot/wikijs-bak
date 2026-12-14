@@ -11,8 +11,8 @@ Compared to typical entry-level development boards, the BPI-M2C places a greater
 == Key Features
 
 - 1 × Arm Cortex-A76 (up to 2.7 GHz) + 3 × Arm Cortex-A76 (up to 2.3 GHz) + 4 × Arm Cortex-A55 (up to 2.1 GHz)
-- Arm Mali-G57 GPU (up to 850 MHz)
-- IMG AX3596 NPU (up to 988 MHz)
+- Arm Mali-G57 GPU , up to 850 MHz
+- IMG AX3596 NPU , up to 988 MHz(8 TOPs)
 - VDSP (Vision/Signal Processing Unit) (up to 1014 MHz)
 - 4 GiB LPDDR4X RAM
 - 64 GB eMMC, with support for MicroSD
@@ -55,7 +55,7 @@ image::/bpi-m2c/m2c_interface_en_2000px_261204.jpg[m2c_interface_en_2000px_26120
 
 |GPU |Arm Mali-G57, up to 850 MHz
 
-|NPU |IMG AX3596, up to 988 MHz
+|NPU |IMG AX3596, up to 988 MHz (8 TOPs)
 
 |VDSP |VQ7, up to 1014 MHz
 
