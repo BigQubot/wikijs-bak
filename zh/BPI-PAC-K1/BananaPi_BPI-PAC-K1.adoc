@@ -22,7 +22,7 @@ link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者�
 == BPI-PAC-K1的产品形态
 通过不同硬件部件的组合与软件功能的配置，BPI-PAC-K1可实现各种最终产品形态，包括且不限于中小型PLC、DTU/RTU、网关、NVR、HMI、SCADA、EMS、通用工业控制器、光储充协调控制器，以及其上功能的融合应用。
 
-image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png]
+image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
  
 == BPI-PAC-K1的使用者
 BPI-PAC-K1，可为不同需求与开发能力的客户，提供不同的开发平台与产品形态：
@@ -83,7 +83,7 @@ TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发�
 == BPI-PAC-K1的体系架构图
 依靠强大性能和丰富的接口，BPI-PAC-K1能够起到边缘侧数据处理与控制中心的作用，配合已具备的组件化工控软件，能够为面向不同现场需求的应用开发者，提供快速开发工业级产品的能力。
 
-image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png]
+image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png,width=800px]
 
 
 
@@ -91,14 +91,14 @@ image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png]
 
 == 主控板硬件接口原理图
 
-image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png]
+image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
 
 == 主控板+耦合器硬件接口原理图
 主控板与耦合器板通过SPI总线相连，共同构成主控模块；主控模块中的耦合器板，通过与符合X-BUS总线标准的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
 
 BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块之间，可能需配置总线驱动模块）。
 
-image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png]
+image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png,width=800px]
 
 
 == 主控模块硬件规格
