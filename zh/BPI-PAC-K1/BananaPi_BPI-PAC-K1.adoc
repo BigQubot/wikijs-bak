@@ -1,7 +1,7 @@
 = BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器
 
 == 关于香蕉派 BPI-PAC-K1 
-BPI-PAC-K1，是基于BPI-CM6核心板（link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6]）设计的、特殊构型的、可扩展的、嵌入式工业控制+物联网控制器（工控机）。
+BPI-PAC-K1，是基于BPI-CM6核心板（link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6]）设计的、特殊构型的、可扩展的、嵌入式工业控制+物联网智能控制器（工控机）。
 
 面向边缘侧工业控制+物联网融合需求，BPI-PAC-K1，具有设计精巧、逻辑层次分明的软件功能架构，
 通过强大的IO扩展能力与工业控制软件的整合能力，能够快速构建多样化的工控产品，并可实现多功能融合。
@@ -22,7 +22,7 @@ link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者�
 == BPI-PAC-K1的产品形态
 通过不同硬件部件的组合与软件功能的配置，BPI-PAC-K1可实现各种最终产品形态，包括且不限于中小型PLC、DTU/RTU、网关、NVR、HMI、SCADA、EMS、通用工业控制器、光储充协调控制器，以及其上功能的融合应用。
 
-image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
+image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png]
  
 == BPI-PAC-K1的使用者
 BPI-PAC-K1，可为不同需求与开发能力的客户，提供不同的开发平台与产品形态：
@@ -83,7 +83,7 @@ TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发�
 == BPI-PAC-K1的体系架构图
 依靠强大性能和丰富的接口，BPI-PAC-K1能够起到边缘侧数据处理与控制中心的作用，配合已具备的组件化工控软件，能够为面向不同现场需求的应用开发者，提供快速开发工业级产品的能力。
 
-image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png,width=800px]
+image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png]
 
 
 
@@ -91,28 +91,89 @@ image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png,width=800px]
 
 == 主控板硬件接口原理图
 
-image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
+image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png]
 
 == 主控板+耦合器硬件接口原理图
 主控板与耦合器板通过SPI总线相连，共同构成主控模块；主控模块中的耦合器板，通过与符合X-BUS总线标准的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
 
 BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块之间，可能需配置总线驱动模块）。
 
-image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png,width=800px]
+image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png]
 
 
-== 主控模块硬件规格
+== 主控模块规格
+[options="header",cols="1,5",width="70%"]
+|=====
+2+| **HardWare Specification of Banana Pi BPI-PAC-K1 Main Control Module**
+| CPU & OS                          | SpacemiT K1 Otca-core X60(RV64GCVB),RVA22,RVV1.0，Bianbu、开源鸿蒙5.0/6.1LTS、Ubantu、Debian、Linux6.1
+| AI                                | 2.0Tops from RlSC-V Core   
+| GPU  															| IMG BXE-2-32@819MHz,32KB SLCOpenGL ES1.1/3.2EGL1.50penCL 3.0Vulkan 1.3
+| Memory                            | 4GB LPDDR4 (8/16GB extendable,Max 16G)                                                                                 
+| Storage                           | 16GB eMMC(32/128GB extendable,Max 128GB)                                                                             
+| SD card                           | MicroSD card slot (Use SD card larger than 256M, no upper limit)                                                                         
+| PCI-E		                          | 1 x NVME M.2 2280（X2）for extra SSD or AI card，● FPC(2 X1)，For Internal use only                                                       
+| Ethernet                          | 2x GbE Ethernet port(dedicated Mac Address)     
+| Serial Ports                      | 4 x RS485 isolated ports  
+| Wireless                          | 1 x 4G/5G Redhat + 2.4G/5G WiFi(RTL8852BS WIFI6) and Bluetooth 5.2  
+| HDMI                              | 1x full-size HDMI digital Audio output(HDMI1.4,up to 1080p@60fps ) 
+| USB                               | 2x USB 2.0 Type-A HOST    
+| SW Licensing chip									| I^2^C chip for software license
+| LED                               | 3 Led with GPIO defined                                                            
+| Power                             | Power In DC24V                                                                    
+| Size                              | Main Control Module：65mm x 105mm x 85mm，IO Module：13.5mm x 105mm x 80mm。DIN Guide Rail                                                 
+| Weight                            | 500g for Maim Control Module                                            
+|=====
+
+
+== IO模块规格
+[options="header",cols="1,5",width="70%"]
+|=====
+2+| **HardWare Specification of Banana Pi BPI-PAC-K1 IO Module**
+| PG-3200														|	32通道数字量输入模块，输入NPN/PNP兼容，输入滤波默认3ms
+| PG-1600														| 16通道数字量输入模块，输入NPN/PNP兼容，输入滤波默认3ms
+| PG-0800														| 8通道数字量输入模块，输入NPN/PNP兼容，输入滤波默认3ms
+|	PG-1616A													|	16通道数字量输入16通道数字量输出模块,输入NPN/PNP兼容，输入滤波默认3ms，输出NPN型
+| PG-1616B													|	16通道数字量输入16通道数字量输出模块,输入NPN/PNP兼容，输入滤波默认3ms，输出PNP型
+| PG-0808A													| 8通道数字量输入8通道数字量输出模块,输入NPN型，输入滤波默认3ms，输出NPN型
+| PG-0808B													|	8通道数字量输入8通道数字量输出模块,输入PNP型，输入滤波默认3ms，输出PNP型
+| PG-0032A													|	32通道数字量输出模块，输出NPN型
+| PG-0032B													| 32通道数字量输出模块，输出PNP型
+| PG-0016A													| 16通道数字量输出模块，输出NPN型
+| PG-0016B													| 16通道数字量输出模块，输出PNP型
+| PG-0008A													| 8通道数字量输出模块，输出NPN型
+| PG-0008B													|	8通道数字量输出模块，输出PNP型
+| PG-0008J													|	8通道继电器输出模块
+| PG-0004J													|	4通道继电器输出模块
+| PG-A40V														| 4通道模拟量电压输入模块	单端信号，量程可调：Disable、-10V~+10V、0V~10V、-5V~+5V、0V~5V、1V~5V
+| PG-A40I														| 4通道模拟量电流输入模块	单端信号，量程可调：Disable、4mA~20mA、0mA~20mA
+| PG-A80V														| 8通道模拟量电压输入模块	单端信号，量程可调：Disable、-10V~+10V、0V~10V、-5V~+5V、0V~5V、1V~5V
+| PG-A80I														|	8通道模拟量电流输入模块	单端信号，量程可调：Disable、4mA~20mA、0mA~20mA
+| PG-A04V														| 4通道模拟量电压输出模块	单端信号，量程可调：Disable、-10V~+10V、0V~10V、-5V~+5V、0V~5V、1V~5V
+| PG-A04I														| 4通道模拟量电流输出模块	单端信号，量程可调：Disable、4mA~20mA、0mA~20mA
+| PG-A08V														| 8通道模拟量电压输出模块	单端信号，量程可调：Disable、-10V~+10V、0V~10V、-5V~+5V、0V~5V、1V~5V
+| PG-A08I														| 8通道模拟量电流输出模块	单端信号，量程可调：Disable、4mA~20mA、0mA~20mA
+| PG-A40														| 4通道模拟量电流&电压兼容输入模块	单端信号，量程可调：Disable、0mA~20mA、4mA~20mA、-20mA~+20mA、-10V~+10V、0V~10V、-5V~+5V、0V~5V、1V~5V
+| PG-A04														| 4通道模拟量电流&电压兼容输出模块	单端信号，量程可调：Disable、0mA~20mA、4mA~20mA、-10V~+10V、0V~10V、-5V~+5V、0V~5V、1V~5V
+| PG-A40TM													|	4通道热电阻、热电偶温度采集模块
+| PG-PL10														| 1通道单端增量式编码器计数模块
+| PG-PL20														|	2通道单端增量式编码器计数模块
+| PG-PS10D													|	1通道SSI绝对值式编码器计数模块
+| PG-PL10D													|	1通道差分增量式编码器计数模块
+| PG-PT02A													|	2通道PTO脉冲输出模块
+| PG-C01SP													|	1通道串行通讯模块
+| PG-P2000													|	扩展电源模块
+| PG-C18_2													|	公共端扩展模块
+| PG-CVR00													|	终端盖板
+|=====
 
 
 == BPI-PAC-K1 产品图集
 
 
 
-== BPI-PAC-K1  PIN定义
+== BPI-PAC-K1 接口定义
 
-= BPI-CM6 IO 接口板
 
-== IO 接口板硬件规格
 
 == GPIO 定义
 
