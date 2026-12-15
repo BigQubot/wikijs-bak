@@ -1,8 +1,7 @@
-= BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器 产品介绍
+= BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器
 
 
-TIP: 进迭时空 K1 RISC-V link:/zh/BPI-F3/BananaPi_BPI-F3[香蕉派 BPI-F3] AI 单板计算机 +
-进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 计算机模组 +
+TIP: 进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 嵌入式计算机核心板 +
 进迭时空 K1 RISC-V link:/zh/BPI-PAC-K1/BananaPi_BPI-PAC-K1[香蕉派 BPI-PAC-K1] 边缘侧工业控制+物联网融合应用控制器（PAC）
 
 
@@ -18,14 +17,10 @@ link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者�
 BPI-PAC-K1 是基于BPI-CM6核心板设计的、可扩展的、嵌入式工业控制计算机。面向边缘侧工业控制+物联网融合需求，具有设计精巧、逻辑层次分明的开发架构，
 通过强大的IO扩展能力与工业控制软件的整合能力，能够快速构建多样化的工控产品，并可实现多功能融合。
 
-**以BPI-PAC-K1构建的多样化产品形态**
+**可以通过BPI-PAC-K1构建的多样化产品形态**
 
 image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png]
-
-
-  
-  
-
+ 
 **BPI-PAC-K1的软件层次架构**
 
 image::/bpi-pac-k1/functional_layer（150kb）.png[functional_layer（150kb）.png]
