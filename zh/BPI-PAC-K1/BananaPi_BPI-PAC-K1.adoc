@@ -1,66 +1,83 @@
 = BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器
 
+== 关于香蕉派 BPI-PAC-K1 
+BPI-PAC-K1，是基于BPI-CM6核心板（link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6]）设计的、可扩展的、嵌入式工业控制计算机。
 
-TIP: 进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 嵌入式计算机核心板 +
-进迭时空 K1 RISC-V link:/zh/BPI-PAC-K1/BananaPi_BPI-PAC-K1[香蕉派 BPI-PAC-K1] 边缘侧工业控制+物联网融合应用控制器（PAC）
-
+BPI-PAC-K1，面向边缘侧工业控制+物联网融合需求，具有设计精巧、逻辑层次分明的开发架构，
+通过强大的IO扩展能力与工业控制软件的整合能力，能够快速构建多样化的工控产品，并可实现多功能融合。
 
 == 关于香蕉派 BPI-CM6 核心板
-
 BPI-CM6 是基于SpacemiT K1设计的核心板，主要用于单板计算机、网络存储、云计算机、智能机器人、工业控制、边缘计算机等。相关资料参见以下链接：
+
+TIP: 进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 嵌入式计算机核心板
+
+== 关于进迭时空 K1（SpacemiT K1）8核 RISC-V AI CPU
+K1是一颗8核64位RISC-V AI CPU芯片，以RISC-V开源指令集为基础，致力打造更高能效、更通用的AI处理器平台，推动全球开源、开发的杜安利生态建设。
+K1 主要应用在单板计算机、网络存储、云电脑、智能机器人、工业控制、边缘计算等领域。
 
 TIP: link:/zh/BPI-F3/SpacemiT_K1[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片介绍] +
 link:/zh/BPI-F3/SpacemiT_K1_datasheet[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片规格] +
 link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者中心]
 
-== 关于香蕉派 BPI-PAC-K1 
-BPI-PAC-K1 是基于BPI-CM6核心板设计的、可扩展的、嵌入式工业控制计算机。面向边缘侧工业控制+物联网融合需求，具有设计精巧、逻辑层次分明的开发架构，
-通过强大的IO扩展能力与工业控制软件的整合能力，能够快速构建多样化的工控产品，并可实现多功能融合。
-
-**可以通过BPI-PAC-K1构建的多样化产品形态**
+== BPI-PAC-K1的产品形态
+通过不同硬件部件的组合与软件功能的配置，BPI-PAC-K1可实现各种最终产品形态，包括且不限于中小型PLC、DTU/RTU、网关、NVR、HMI、SCADA、EMS、通用工业控制器、光储充协调控制器，以及其上功能的融合应用。
 
 image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png]
  
-**BPI-PAC-K1的软件层次架构**
+== BPI-PAC-K1的使用者
+BPI-PAC-K1，可为不同需求与开发能力的客户，提供不同的开发平台与产品形态：
 
-image::/bpi-pac-k1/functional_layer（150kb）.png[functional_layer（150kb）.png]
+==== 1、具有市场营销能力及系统集成能力的客户
 
+TIP: link:/zh/BPI-F3/SpacemiT_K1[货架式的工业级应用产品]
 
-== 主要硬件特点
-* 进迭时空8核RISC-V芯片，CPU集成2.0 TOPs AI算力
-* 4GB LPDDR4内存(支持可选,4,8,16GB)
-* 16GB eMMC存储
-* 1x SDIO RTL8852BS Wifi6 /BT5.2模块
-* 1x Integrates RTL8211F PHY
-* 5-lane PCIE2.1 扩展能力接口
-* 1x USB 3.0 + 2x USB 2.0 接口
-* 1x HDMI 1.4 接口
-* 1x MIPI DSI 显示接口
-* 3x MIPI CSI 摄像头接口
-* 1x RGMII 接口
-* 10x UART 串口接口
-* 尺寸: 40x55MM
+==== 2、具有特定产品定制需要的客户
+
+TIP: link:/zh/BPI-F3/SpacemiT_K1[基于可持续二次开发的开放式工业级硬软件平台与开发能力，能够快速形成特定产品]
+
+==== 3、具有一定应用软件开发能力的客户
+
+TIP: link:/zh/BPI-F3/SpacemiT_K1[基于PAC7204RV的硬件平台、操作系统及产品自带的软件框架，快速完成应用功能开发]
+
+==== 4、具有完整应用软件开发能力的客户
+
+TIP: link:/zh/BPI-F3/SpacemiT_K1[基于PAC7204RV的硬件平台与操作系统，独立完成全栈应用软件的开发]
+
+==== 5、对需要国产化自主可控知识产权的客户
+
+TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发平台及特定应用的全套知识产权资料]
+
+ 
+== BPI-PAC-K1的主要硬件参数
+* 进迭时空K1 AI CPU，集成2 TOPS AI算力
+* 8核X60核，每个X60核的性能为ARM A55的150%
+* 4GB LPDDR4 +16GB eMMC + TF卡
+* 2 x 1000M LAN口 + 4 x RS485串口
+* 4G/5GRedcap + WiFi/BT
+* 1 x HDMI + 2 x USB2.0 
+* 内置PCI-E M.2接口，可扩展大容量SSD硬盘/M.2接口AI算力卡
+* 内置软件狗加密芯片
+* X-Link高速总线（6M bps）
+* 多型卡片式IO板卡（AI、AO、DI、DO、PI、PO...）
 * 运行温度: -40°C to 85°C
 
-== 关于BPI-PAC-K1 边缘侧工业控制+物联网融合智能控制器
+== BPI-PAC-K1的主要软件支撑环境（可选配）
+* Bianbu（进迭时空深度定制Linux），开源鸿蒙（OpenHarmony）5.1/6.1LTS
+* 支持C/C++、JAVA、JS、Pyhton编程
+* Sqlite及其它关系数据库
+* InfluxDB时序数据库
+* Nginx（HTTP 服务器、反向代理服务器和负载均衡器）
+* 工业控制实时数据库（RTDB）
 
-
-== 主要特点
-
-* 进迭时空8核RISC-V芯片，CPU集成2.0 TOPs AI算力
-* 4GB LPDDR4内存(支持可选,4,8,16GB)
-* 16GB eMMC存储
-* 1x SDIO RTL8852BS Wifi6 /BT5.2模块
-* 1x Integrates RTL8211F PHY
-* 5-lane PCIE2.1 扩展能力接口
-* 1x USB 3.0 + 2x USB 2.0 接口
-* 1x HDMI 1.4 接口
-* 1x MIPI DSI 显示接口
-* 3x MIPI CSI 摄像头接口
-* 1x RGMII 接口
-* 10x UART 串口接口
-* 尺寸: 40x55MM
-* 运行温度: -40°C to 85°C
+== BPI-PAC-K1的主要工控软件组件（可选配）
+* PLC功能：基于Beremiz的IEC61131-3 开发环境（IDE）和运行时（RunTime）
+* 网关功能：300^+^工业协议库，包含国际/国家标准的电力、新能源、PLC、物联网协议，具有协议快速二次开发的框架
+* HMI功能：C/S架构与B/S架构的HMI编辑器与运行时程序，支持开源鸿蒙
+* SCADA功能：C/S架构/B/S架构的SCADA系统
+* 视频监控功能：RTSP/RTMP/Onvif功能，实现视频流编解码
+* AI功能（计算机视觉）：可利用K1 2TOPS算力，实现轻量级AI图片分析
+* AI功能（生成式大模型）：可利用M.2扩展算力卡，实现轻量级AI推理能力
+* 上述功能的开放数据接口（API）
 
 == 应用方向
 
