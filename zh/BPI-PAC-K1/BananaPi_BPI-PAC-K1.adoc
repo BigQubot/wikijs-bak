@@ -1,9 +1,9 @@
 = BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器
 
 == 关于香蕉派 BPI-PAC-K1 
-BPI-PAC-K1，是基于BPI-CM6核心板（link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6]）设计的、可扩展的、嵌入式工业控制计算机。
+BPI-PAC-K1，是基于BPI-CM6核心板（link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6]）设计的、特殊构型的、可扩展的、嵌入式工业控制+物联网控制器（工控机）。
 
-BPI-PAC-K1，面向边缘侧工业控制+物联网融合需求，具有设计精巧、逻辑层次分明的开发架构，
+面向边缘侧工业控制+物联网融合需求，BPI-PAC-K1，具有设计精巧、逻辑层次分明的软件功能架构，
 通过强大的IO扩展能力与工业控制软件的整合能力，能够快速构建多样化的工控产品，并可实现多功能融合。
 
 == 关于香蕉派 BPI-CM6 核心板
@@ -57,7 +57,7 @@ TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发�
 * 1 x HDMI + 2 x USB2.0 
 * 内置PCI-E M.2接口，可扩展大容量SSD硬盘/M.2接口AI算力卡
 * 内置软件狗加密芯片
-* X-Link高速总线（6M bps）
+* X-BUS内部高速总线（6M bps）
 * 多型卡片式IO板卡（AI、AO、DI、DO、PI、PO...）
 * 运行温度: -40°C to 85°C
 
@@ -77,19 +77,31 @@ TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发�
 * 视频监控功能：RTSP/RTMP/Onvif功能，实现视频流编解码
 * AI功能（计算机视觉）：可利用K1 2TOPS算力，实现轻量级AI图片分析
 * AI功能（生成式大模型）：可利用M.2扩展算力卡，实现轻量级AI推理能力
-* 上述功能的开放数据接口（API）
+* 基于上述功能的开放式数据接口（API）
 
-== 应用方向
 
-== 快速上手
+== BPI-PAC-K1的体系架构图
+依靠强大性能和丰富的接口，BPI-PAC-K1能够起到边缘侧数据处理与控制中心的作用，其已具备的组件化工控软件，为面向不同现场需求的应用开发者，提供了快速开发工业级产品的能力。
 
-TIP: link:/zh/BPI-PAC-K1/GettingStarted_BPI-PAC-K1[BPI-PAC-K1 快速上手开发]
+image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png]
+
+
 
 = 硬件
 
-== 硬件接口示意图
+== 主控板硬件接口原理图
 
-== 硬件规格
+image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png]
+
+== 主控板+耦合器硬件接口原理图
+主控板与耦合器板通过SPI总线相连，共同构成主控模块；主控模块中的耦合器板，通过与符合X-BUS总线标准的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
+
+BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块之间，可能需配置总线驱动模块）。
+
+image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png]
+
+
+== 主控模块硬件规格
 
 == BPI-PAC-K1 产品图集
 
@@ -102,6 +114,10 @@ TIP: link:/zh/BPI-PAC-K1/GettingStarted_BPI-PAC-K1[BPI-PAC-K1 快速上手开发
 == IO 接口板硬件规格
 
 == GPIO 定义
+
+== 快速上手
+
+TIP: link:/zh/BPI-PAC-K1/GettingStarted_BPI-PAC-K1[BPI-PAC-K1 快速上手开发]
 
 = 开发
 
