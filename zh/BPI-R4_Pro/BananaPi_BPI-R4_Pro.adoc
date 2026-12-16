@@ -295,13 +295,62 @@ TIP: MLO in Wi-Fi 7: https://mediatek-marketing.files.svdcdn.com/production/docu
 TIP: Banana Pi BPI-R4-NIC-BE14: https://wikidevi.wi-cat.ru/Banana_Pi_BPI-R4-NIC-BE14
 
 = 系统镜像
-== OpenWRT
+
+TIP: 8X和4E型号上的部分网络端口存在组合关系，一个组合组内同一时间仅能使用一个端口，其中一个端口处于使用状态时，另一个端口将无法使用。在4E型号设备上，组合端口需要在U-Boot中进行切换，而在8X型号设备上，组合端口会根据连接的网络端口自动完成切换有关。4E组合网络端口的切换说明，请参阅 https://docs.banana-pi.org/en/BPI-R4_Pro/GettingStarted_BPI-R4_Pro#_r4pro_4e_switchable_combo_network_port[这里].
+
+== R4Pro 8X OpenWRT
+
+NOTE: BPI-R4Pro-8X-BE14-MT76-OpenWRT24.10-DSA-251229
+
+TIP: 1. 新增对/4G5G蜂窝模块的支持(Quectel RM500U,RM520N-GL and EM05) + 
+2. 新增了MLD配置（该配置无法通过网页界面完成，仅能通过SSH操作实现）+ 
+3. 新增支持1000BASE-T and 2.5GBASE-T for 10G RJ45 WAN/LAN
+
+Baidu : https://pan.baidu.com/s/15oDSZpSMqhSY1x5hPW9oUw?pwd=8888 (pincode: 8888)
+
+Google drive: 
+https://drive.google.com/file/d/1hjnuJb-BgeMq4YS53VQVeG1MvW6gMbo-/view?usp=sharing
+
 
 NOTE: BPI-R4Pro-8X-BE14-MT76-OpenWRT24.10-DSA-251125
 
-百度网盘: https://pan.baidu.com/s/1_h0JLKi-Bms7pLfGfLX1EA?pwd=8888 (pincode: 8888)
+TIP: This image does not support 5G Cellular modules and 10G RJ45 WAN/LAN only supports 10GBASE-T.
 
-Google 硬盘: https://drive.google.com/drive/folders/1CX69Psq1pP6AcNJoHAFFRbRbhPBrn1kJ?usp=sharing
+Baidu Could: https://pan.baidu.com/s/1_h0JLKi-Bms7pLfGfLX1EA?pwd=8888 (pincode: 8888)
+
+Google drive: https://drive.google.com/drive/folders/1CX69Psq1pP6AcNJoHAFFRbRbhPBrn1kJ?usp=sharing
+
+== R4Pro 4E OpenWRT
+
+TIP: This image uses the RJ45 WAN port by default. If you need to switch the network port, please see gettingstart.
+
+NOTE: BPI-R4Pro-4E-BE14-MT76-OpenWRT24.10-260325
+
+baidu:
+ https://pan.baidu.com/s/1ua5rsYfvhIsRWIck5JAq-w?pwd=8888 (pincode: 8888)
+ 
+ 
+Google：   https://drive.google.com/file/d/14yLY03b0ZTOKOQII_fjmhaBkov8ja-oC/view?usp=sharing
+
+== mxl chip firmware
+
+TIP: mxl862xxc_1030_1085_1085_0069_signed_xfi_upgrade_fca.bin
+
+google: https://drive.google.com/file/d/1UWM9FcXXODB3urIuEHKBPlv8zLsU08_E/view?usp=sharing
+
+Baidu:  https://pan.baidu.com/s/1dgXbMNBZUGYdJ9GgM0ZB4g?pwd=8888 code: 8888
+
+TIP: mxl862xxc_1030_1085_1085_0069_signed_upgrade_xfi_v2.bin
+
+NOTE: More information: https://forum.banana-pi.org/t/new-1-0-85-mxl-firmware/27876
+
+//- Change the default configurations for _dsa.bin and _xfi.bin.
+- Reduce the startup configuration size to 4 KB.
+- Disable the port map update service in cfg_in_seq_attached.c.
+
+Google: https://drive.google.com/drive/folders/1xgYXWYAl_wiU-pC-dyDegxbBbyNOrEAG
+
+Baidu:  https://pan.baidu.com/s/1dl2jbVtLR3KKGyu78D-Lug?pwd=8888 code: 8888
 
 == BpiRouterOS 
 
