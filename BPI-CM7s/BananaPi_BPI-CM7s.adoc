@@ -15,9 +15,10 @@ The module offers a variety of bus and expansion interfaces, supports eMMC flash
 * RAM：2/4/8/16/32GB LPDDR4/4X
 * eMMC：32/64/128/256GB eMMC
 * interface：On-board 3×100-pin connector (DF40C-100DP-04V), supports multiplexed buses and control pins like Type-C/DP1.4, HDMI 2.1/eDP1.3, MIPI DPHY/CSI, USB 3.0/2.0, SATA III/PCIe 2.0, SDIO 3.0/RGMII, SDMMC, and I2C/I2S/UART/SPI/CAN/PWM/GPIO.
-* Power supply：Input DC 5V (MAX 2500mA); Output DC 3.3V/1.8V (MAX 600mA)
+* Module input voltage: 4.0V recommended; must not exceed 5.5V
 * Size：55 x 40 x 1.6 mm
-* Input：DC 5V MAX 2500mA
+* Operating temperature：0℃ ~ 80 ℃
+* Peak input current: 3A
 * Output：DC 3.3V MAX 600mA 和 DC 1.8V MAX 600mA
 * PCB size：55 x 40 x 1.6 mm (L x W x H)
 
@@ -40,43 +41,46 @@ image::/cm7s/banana_pi_bpi-cm7s_interface.jpg[banana_pi_bpi-cm7s_interface.jpg]
 |====
 2+| HardWare Specification of Banana Pi BPI-CM7s
 |Item |	Function
-|CPU	| RK3588S SoC Quad-core ARM Cortex-A76 & Quad-coreCortex-A55
-|GPU	| ARM Mali-G610 MP4 GPU
-ARM Mali-G610 MP4 quad-core GPU, supports OpenGL ES 1.1/2.0/3.2, OpenCL 2.2, Vulkan 1.1/1.2, with a computing power of 450 GFLOPS
+|CPU	| RK3588S quad-core Cortex-A76 @ 2.4GHz and quad-core Cortex-A55 @ 1.8GHz, 8nm process
+.2+|GPU	| ARM Mali-G610 MP4 GPU
+|ARM Mali-G610 MP4 quad-core GPU, supports OpenGL ES 1.1/2.0/3.2, OpenCL 2.2, Vulkan 1.1/1.2, with a computing power of 450 GFLOPS
 .3+|NPU |	6 TOPS@INT8
 |Supports INT4，INT8，INT16，FP16 Mixed operations
-|Supports deep learning frameworks:TensorFlow、PyTorch、Caffe,etc.
+|Supports deep-learning frameworks: TensorFlow, PyTorch, Caffe, and more.
 .2+|VPU/Codec	
-| Hardware decoding:Supports 8K@60fps (H.265/VP9/AVS2)、8K@30fps (H.264)、4K@60fps (AV1)。
-|Hard coding:8K@30fps (H.265/H.264)，Supports simultaneous editing and decoding
+|Hardware decoding: supports 8K@60fps (H.265/VP9/AVS2), 8K@30fps (H.264), and 4K@60fps (AV1).
+|Hardware encoding: 8K@30fps (H.265/H.264), with simultaneous encoding and decoding.
 |ISP	|Integrated 48MP ISP, supports HDR and 3DNR
-|RAM	|4GB/8GB/16GB 32GB LPDDR4/LPDDR4x/LPDDR5，default is LPDDR5 8GB
-.3+|Flash	|32GB/64GB/128GB eMMC，default is eMMC 64GB
-|Supports MicroSD card expansion
-|M.2 M-KEY Socket：PCIe2.1 NVMe SSD
-.2+|Display	
-|1x HDMI OUT 2.1, supports 8K@60Hz or 4K@120Hz 2x MIPI DSI with a maximum resolution of 4K@60Hz
-|1x DP1.4, supports up to 8K@30Hz
-.2+|Camera	
-|	2x 4-lane MIPI CSI, up to 2.5Gbps per lane
-|Supports up to three MIPI camera inputs
+|RAM	|Supports 4GB/8GB/16GB/32GB LPDDR4/LPDDR4x
+.3+|Flash	|32GB/64GB/128GB/256GB eMMC
+|SDMMC signals exposed; the microSD socket is on the carrier
+|PCIe 2.1 ×1 signals exposed; CM7s-IO provides an M.2 Key M socket (PCIe 2.1 ×1)
+.3+|Display	
+|1× HDMI 2.1 or eDP 1.3; HDMI supports 8K@60Hz or 4K@120Hz
+|1 USB 3.0 / DP 1.4 signal group, including combined USB + DP modes; DP supports up to 8K@30Hz
+|MIPI D-PHY TX: 1× 4-lane + 1× 2-lane; MIPI DSI supports up to 4K@60Hz
+.3+|Camera	
+|MIPI D-PHY RX: 2× 2-lane
+|MIPI CSI RX: 1× 4-lane or 2× 2-lane
+|Up to 2.5Gbps per lane; available combinations depend on carrier wiring and software configuration
 .2+|Network	
 |1x GMAC, providing RGMII/RMII interface output
-|onboard IEEE 802.11a/b/g/n/ac/ax WIFI6 and BT5.3 syn43752
-|PCIe	| 2x PCIe 2.0 1-lans
-.4+|USB	
-|3x USB 3.0
-|2x USB 2.0 Host
-|1x USB 2.0 OTG
-|1× Type-C (USB 3.1)
+|SDIO 3.0 or RGMII: multiplexed signals selected according to the carrier design
+.3+|PCIe	
+| Group 1: 1× SATA III or PCIe 2.1 ×1
+| Group 2: 1× SATA III, PCIe 2.1 ×1 or USB 3.0
+| Select one function within each multiplexed group
+.3+|USB	
+|Type-C USB 3.0 channel; 1 additional optional multiplexed USB 3.0 channel; 3× USB 2.0
+|The optional USB 3.0 channel shares high-speed expansion group 2 with PCIe / SATA; the Type-C channel is separate
+|Type-C / DP functionality depends on the carrier design
 .3+|Audio	
 |SPDIF_Tx x2
 |I2S x4
 |PDM x2
-.3+|Others	
-｜UART DEBUG x1
-｜FAN x1
-｜RTC x1
+.2+|Others	
+|UART DEBUG x1
+|Fan-control and RTC-related signals exposed; fan connector, RTC IC and battery connector on CM7s-IO
 |====
 
 
@@ -398,6 +402,38 @@ ARM Mali-G610 MP4 quad-core GPU, supports OpenGL ES 1.1/2.0/3.2, OpenCL 2.2, Vul
 |===
 ====
 
+=== Module power supply guidance
+
+[options="header",cols="1,5"]
+|====
+|Item |	Guidance
+|Recommended supply voltage | 4.0V DC
+|Input voltage ceiling | 5.5V; a ceiling that must not be exceeded, not the recommended operating voltage
+|Peak input current | 3A at the module input, excluding the carrier and peripherals
+|====
+
+=== Module interfaces and multiplexed functions
+
+CM7s exposes display, camera, USB and storage expansion signals through its board-to-board connectors for custom carrier designs. The table below describes module signal capabilities; physical connector counts and available functions depend on the carrier hardware and software configuration.
+
+[options="header",cols="1,1,3"]
+|====
+|Interface category |	Count and function | Notes
+|Type-C / DisplayPort | 1 USB 3.0 / DP 1.4 signal group | 	The schematic lists 4-lane DP, Type-C USB and combined USB + 2-lane DP modes; availability depends on the carrier and software.
+|HDMI / eDP | 1× HDMI 2.1 or eDP 1.3 | Multiplexed alternatives, not two independent ports.
+|USB |Type-C USB 3.0 channel + 1 optional multiplexed USB 3.0 channel; 3× USB 2.0 | The Type-C channel is separate from high-speed expansion group 2 below. USB 2.0 comprises 1× OTG + 2× Host; do not double-count multiplexed functions or hub downstream ports.
+| SDMMC | 1× SDMMC | 	For storage expansion on the carrier.
+| SDIO / RGMII | 	SDIO 3.0 or RGMII | 	Multiplexed alternatives selected by the carrier design, not two independent interfaces.
+| MIPI D-PHY TX | 1× 4-lane + 1× 2-lane | Two transmit interfaces for display expansion.
+| MIPI D-PHY RX | 2× 2-lane | Two receive interfaces for camera expansion.
+| MIPI CSI RX | 1× 4-lane or 2× 2-lane | Alternative lane configurations selected according to camera wiring and configuration.
+| High-speed expansion group 1 | 1× SATA III or PCIe 2.1 ×1 | Select one function for this signal group.
+| High-speed expansion group 2 | 1× SATA III, PCIe 2.1 ×1 or USB 3.0 | Select one function for this signal group; the three alternatives are not simultaneously available ports.
+|====
+
+WARNING: **Carrier design and interface multiplexing**:
+“Or” indicates alternative functions within a signal group. Do not add these alternatives together as simultaneously available ports. The Type-C / DP channel also supports combined USB + DP lane configurations in the schematic, so it is not always a mutually exclusive choice. Type-C describes a connector form factor; DP and USB functions require the corresponding carrier circuitry. Confirm pin assignments, lane mappings and simultaneous-use combinations against the schematic, pin definitions and device tree configuration for the applicable hardware revision.
+
 == BPI-CM7s-IO Base board
 
 The CM7s-IO is the IO board for the BPI-CM7s, measuring 100x79x41 mm. It's great for quickly evaluating the features of the BPI-CM7s platform, debugging peripheral drivers, and developing system prototypes. It can also serve as a reference hardware design for products like industrial gateways, edge AI inference terminals, and multimedia interactive devices, helping users smoothly transition from prototyping to mass deployment.
@@ -473,6 +509,14 @@ google dirver: https://drive.google.com/drive/folders/1x2KOX1F4-DVyyV_9qfdH28PWI
 == Third-party mirror
 
 Armbian: https://armbian.com/boards/armsom-cm7s-io
+
+= FAQ
+
+== Q1:Can the module be powered directly from 5V?
+
+Use a regulated 4.0V supply as the design target rather than adopting 5V as the default. The PMIC input must not exceed 5.5V. DC-DC output error, startup overshoot or load transients can raise the input above this limit and damage the PMIC. Allow voltage margin instead of relying only on the nominal supply rating.
+
+The supply must support the module’s 3A peak input current, with additional allowance for the carrier, peripherals and load transients. Check voltage, ripple and startup/load-switching overshoot at the module input. These values apply only to the module input; follow the separate specifications for carrier DC jacks, USB and peripheral supplies. Do not connect a carrier input such as 12V directly to module power pins.
 
 = Easy to buy
 
