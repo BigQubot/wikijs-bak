@@ -562,6 +562,37 @@ linux-6.1 kernel don't include MT76 wifi driver, it can't support BE14000 wifi c
 == BpiRouterOS 
 
 * https://docs.banana-pi.org/en/BpiRouterOS/BananaPi_BpiRouterOS
+
+== Third Party
+
+=== OpenWrt
+
+NOTE: BL2 for openwrt 21 version
+
+Baidu cloud: https://pan.baidu.com/s/1M2oImROOQR8VhBAoR8DVhA?pwd=8888 (pincode: 8888)
+
+Google drive:
+https://drive.google.com/file/d/1CRnvIcVujYYd1KT1AOmk37N6yK3WXL4T/view?usp=sharing
+     
+     
+=== RDK-B
+
+RDK Broadband (Router Profile)
+
+Recipe here (license may be required) https://wiki.rdkcentral.com/display/RDK/RDK-B+BananaPi+R4
+
+Note:
+
+1. Pre-release and Beta instructions are listed alongside latest official release(s)
+2. RDK Official releases are available here, license required -> https://wiki.rdkcentral.com/display/CMF/RDK-B+Releases
+
+=== Armbian
+
+https://www.armbian.com/bananapi-r4/
+
+=== EasyMesh
+
+https://github.com/woziwrt/openwrt-easymesh-wifi7
      
 = 样品购买
 
