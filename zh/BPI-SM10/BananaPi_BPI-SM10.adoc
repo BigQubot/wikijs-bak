@@ -17,6 +17,8 @@ BPI-SM10（K3-CoM260）开发套件全面支持各类AI算法和模型部署。�
 
 image::/bpi-sm10/spacemit_k3_ai_chip.jpg[spacemit_k3_ai_chip.jpg]
 
+* SpacemiT K3 芯片 : https://www.spacemit.com/products/keystone/k3
+
 === K3 芯片简介
 
 * Google drie link : https://drive.google.com/file/d/1BTGIb1Xchi3w1ICUPXK_TaWwqjhtNEkm/view?usp=sharing
@@ -54,8 +56,6 @@ TIP: link:/zh/BPI-SM10/GettingStarted_BPI-SM10[BPI-SM10 快速入门]
 
 == BPI-SM10 模组
 
-=== 模组硬件接口
-
 === 核心板接口
 
 image::/bpi-sm10/k3_com260_core_board.jpg[k3_com260_core_board.jpg]
@@ -67,19 +67,26 @@ image::/bpi-sm10/k3_com260_core_board.jpg[k3_com260_core_board.jpg]
 2+| **Banana Pi BPI-SM10 RISC-V 模组硬件规格**
 |主控 |进迭时空 K3 RISC-V AI CPU
 
-.6+|CPU
+.5+|CPU
 |8x X100™ 64-bit RISC-V CPU 内核, 主频高达2.4GHz
 |2个集群，每个集群有4个核心，每个集群包含4MB共享二级缓存，支持跨集群访问
 |每个X100核心包含64KB的指令缓存（I-cache）和64KB的数据缓存（D-cache）
 |完全兼容RVA23 定义
 |支持 RVV 1.0, VLEN:256 bits
-|
 .4+|AI 性能
 |8 x A100™人工智能中央处理器核心，运算能力达60 TOS
 |2个集群，每个集群有4个核心，每个集群包含1MB共享二级缓存和1.5MB紧密耦合内存（TCM），支持跨集群访问
 |每个A100核心包含32KB指令缓存和32KB数据缓存
 |支持 RVV 1.0, VLEN:1024 bits
-
+.4+| 硬件安全引擎
+|支持国际通用密码算法及中国商用密码算法
+|- 哈希算法：SHA1 / SHA224 / SHA256、SM3
+|- 对称加密算法：AES-128/192/256、SM4
+|- 非对称加密算法：RSA-1024/2048/4096、ECC-128/256/512、SM2
+.3+| 安全系统方案
+|支持基于 HW-RoT 的 Secure Boot
+|支持 RISC-V 架构（PMP/IOPMP 隔离机制）的 TEE 可信计算
+|支持 OP-TEE 安全操作系统
 |GPU | 集成3D图形处理器，支持Vulkan、OpenCL和OpenGL ES
 |内存|8GB/16GB/32GB 64-bit LPDDR5,6400MT/s
 |存储|支持内置UFS、SD卡和外置NVMe
@@ -128,6 +135,49 @@ image::/bpi-sm10/spacemit_k3_blockdiagram.jpg[spacemit_k3_blockdiagram.jpg]
 == BPI-SM10 照片
 
 link:/zh/BPI-SM10/BPISM10Productphotogallery[BPI-SM10 Product photogallery]
+
+= 配件
+
+= 开发
+
+== 资源
+
+NOTE: K3-COM260 核心板原理图
+
+https://cdn-resource.spacemit.com/file/product/K3/k3_com260_hw/k3-com260_p1_lp5315b_32x2_v03_20260312.pdf
+
+NOTE: K3-COM260 底板原理图
+
+https://cdn-resource.spacemit.com/file/product/K3/k3_com260_hw/k3-com260_kit_v02_20260306.pdf
+
+NOTE: K3 最小系统参考设计原理图
+
+https://cdn-resource.spacemit.com/file/chip/K3/k3-minisys-au4562.pdf
+
+NOTE: SM10 DXF 文件
+
+百度云盘: https://pan.baidu.com/s/1iV0aOuOog4YNyzJ9Z3TUSg?pwd=8888 提取码: 8888 
+
+谷歌云盘: https://drive.google.com/file/d/1hj35hsUN-olnTsghVTAsX_2n7akTWl_i/view?usp=sharing
+
+NOTE: SM10 3D 文件
+
+百度云盘: https://pan.baidu.com/s/169kmRI9mxaD327aWMDxR4Q?pwd=8888 提取码: 8888
+
+谷歌云盘: https://drive.google.com/file/d/13S6Rzhx4gv_iycEqI1ZuAOHbUQVb1zal/view?usp=sharing
+
+== 源代码
+
+= 系统镜像
+== Bianbu
+NOTE: Bianbu-K3-v4.0.img(LXQt and Minimal)
+
+http://archive.spacemit.com/image/k3/version/bianbu/v4.0/
+
+== Buildroot
+NOTE: Buildroot-K3-V1.0.0.img
+
+http://archive.spacemit.com/image/k3/version/buildroot/v1.0.0/
 
 = 样品购买
 
