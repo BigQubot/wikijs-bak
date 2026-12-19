@@ -24,30 +24,7 @@ link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者�
 
 image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
  
-== BPI-PAC-K1的使用者
-BPI-PAC-K1，可为不同需求与开发能力的客户，提供不同的开发平台与产品形态：
 
-==== 1、具有市场营销能力及系统集成能力的客户
-
-TIP: link:/zh/BPI-F3/SpacemiT_K1[货架式的工业级应用产品]
-
-==== 2、具有特定产品定制需要的客户
-
-TIP: link:/zh/BPI-F3/SpacemiT_K1[基于可持续二次开发的开放式工业级硬软件平台与开发能力，能够快速形成特定产品]
-
-==== 3、具有一定应用软件开发能力的客户
-
-TIP: link:/zh/BPI-F3/SpacemiT_K1[基于PAC7204RV的硬件平台、操作系统及产品自带的软件框架，快速完成应用功能开发]
-
-==== 4、具有完整应用软件开发能力的客户
-
-TIP: link:/zh/BPI-F3/SpacemiT_K1[基于PAC7204RV的硬件平台与操作系统，独立完成全栈应用软件的开发]
-
-==== 5、对需要国产化自主可控知识产权的客户
-
-TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发平台及特定应用的全套知识产权资料]
-
- 
 == BPI-PAC-K1的主要硬件参数
 * 进迭时空K1 AI CPU，集成2 TOPS AI算力
 * 8核X60核，每个X60核的性能为ARM A55的150%
@@ -81,24 +58,38 @@ TIP: link:/zh/BPI-F3/SpacemiT_K1[可转让完整的硬件设计、应用开发�
 
 
 == BPI-PAC-K1的体系架构图
-依靠强大性能和丰富的接口，BPI-PAC-K1能够起到边缘侧数据处理与控制中心的作用，配合已具备的组件化工控软件，能够为面向不同现场需求的应用开发者，提供快速开发工业级产品的能力。
+依靠强大性能和丰富的接口，BPI-PAC-K1能够起到边缘侧数据处理与控制中心的作用。
+
+配合已具备的组件化工控软件，为面向不同现场需求的应用开发者，提供快速开发工业级产品的能力。
 
 image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png,width=800px]
 
 
+= 硬件结构说明
 
-= 硬件
+BPI-PAC-K1，由主控模块（Main Control Unit）+ 卡片式IO单元（IO Card Unit）构成。
 
-== 主控板硬件接口原理图
+image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png,width=800px]
+
+== 1、主控模块（Main Controller Unit）硬件原理
+主控单元（Main Control Unit），由主控板（iController board）与耦合器板（iCoupler Board）构成，独立封在一个铝合金机壳（Main Control Unit）里。
+
+Main Control Unit 实际上是一个可独立使用的高性能嵌入式微型工控机，具有一般工控机的所有功能。
+
+与一般工控机不同的是，Main Control Unit 通过与符合X-BUS总线标准的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
+
+Main Control Unit 与可拔插卡片式IO模块，统一安装在35mm DIN导轨上。
 
 image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
 
-== 主控板+耦合器硬件接口原理图
-主控板与耦合器板通过SPI总线相连，共同构成主控模块；主控模块中的耦合器板，通过与符合X-BUS总线标准的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
+image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
+
+== 2、主控板（iController）+耦合器（iCoupler）硬件原理
+主控板与耦合器板通过SPI总线相连，共同构成主控模块（Controller Module）。
+主控模块（Control Module）中的耦合器板（iCoupler），
 
 BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块之间，可能需配置总线驱动模块）。
 
-image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png,width=800px]
 
 
 == 主控模块规格
@@ -174,12 +165,16 @@ image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.p
 == BPI-PAC-K1 接口定义
 
 
-
-
 == 快速上手
 
-TIP: link:/zh/BPI-PAC-K1/GettingStarted_BPI-PAC-K1[BPI-PAC-K1 快速上手开发]
+BPI-PAC-K1，可为不同需求与开发能力的客户，提供不同的开发平台与产品形态。
 
+TIP: link:/zh/BPI-F3/SpacemiT_K1[货架式的工业级应用产品] +
+link:/zh/BPI-F3/SpacemiT_K1[利用可持续二次开发的开放式工业级硬软件平台与开发能力，快速形成特定产品] +
+link:/zh/BPI-F3/SpacemiT_K1[利用iDevtoolkit，快速完成应用功能开发] +
+link:/zh/BPI-F3/SpacemiT_K1[利用PAC7204RV的硬件平台与操作系统，独立完成全栈应用软件的开发] +
+link:/zh/BPI-F3/SpacemiT_K1[可转让的全套知识产权资料]
+ 
 = 开发
 
 == 软件源代码
