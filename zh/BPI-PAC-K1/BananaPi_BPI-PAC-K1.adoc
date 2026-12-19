@@ -1,5 +1,6 @@
 = BPI-PAC-K1 边缘侧工业控制+物联网融合应用控制器
 
+= 产品说明
 == 关于香蕉派 BPI-PAC-K1 
 BPI-PAC-K1，是基于BPI-CM6核心板（link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6]）设计的、特殊构型的、可扩展的、嵌入式工业控制+物联网智能控制器（工控机）。
 
@@ -19,13 +20,28 @@ TIP: link:/zh/BPI-F3/SpacemiT_K1[进迭时空（SpacemiT）K1 8 核 RISC-V 芯�
 link:/zh/BPI-F3/SpacemiT_K1_datasheet[进迭时空（SpacemiT）K1 8 核 RISC-V 芯片规格] +
 link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者中心]
 
-== BPI-PAC-K1外部构型
-通过不同硬件部件的组合与软件功能的配置，BPI-PAC-K1可实现各种最终产品形态，包括且不限于中小型PLC、DTU/RTU、网关、NVR、HMI、SCADA、EMS、通用工业控制器、光储充协调控制器，以及其上功能的融合应用。
+== BPI-PAC-K1的构型与功能
+BPI-PAC-K1由一个主控单元（Main Control Unit）与一组按需选配的可拔插卡片式IO单元组成，单元之间通过X-BUS高速总线相连。
+
+主控单元（Main Control Unit）实现基于网口、串口、4G/5G、WIFI/BT的IoT通信与HMI（HDMI/USB）交互；卡片式IO单元实现电气IO（AI/AO/DI/DO等）接入。
+
+主控单元的CPU（同时包含GPU、VPU、AI能力），配合合适的DDR+eMMC+SSD，实现对数据（含视频）的南北向通信、数据综合处理、展示、及控制。 
 
 image::/bpi-pac-k1/front(150kb).png[front(150kb).png]
 
-== BPI-PAC-K1能够构成的最终产品
-通过不同硬件部件的组合与软件功能的配置，BPI-PAC-K1可实现各种最终产品形态，包括且不限于中小型PLC、DTU/RTU、网关、NVR、HMI、SCADA、EMS、通用工业控制器、光储充协调控制器，以及其上功能的融合应用。
+
+== BPI-PAC-K1的体系架构图
+依靠强大性能和丰富的接口，BPI-PAC-K1能够成为边缘侧数据处理与控制的中心。
+
+配合已具备的组件化工控软件，为面向不同现场需求的应用开发者，提供快速开发工业级产品的能力。
+
+image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png,width=800px]
+
+
+== 以BPI-PAC-K1构建的应用产品
+通过不同硬件部件的组合与软件功能的配置，BPI-PAC-K1可实现各种最终产品形态。
+
+包括且不限于：中小型PLC、DTU/RTU、网关、NVR、HMI、SCADA、EMS、通用工业控制器、光储充协调控制器，以及其上功能的融合应用。
 
 image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
  
@@ -43,7 +59,7 @@ image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
 * 多型卡片式IO板卡（AI、AO、DI、DO、PI、PO...）
 * 运行温度: -40°C to 85°C
 
-== BPI-PAC-K1的主要软件支撑环境（可选配）
+== BPI-PAC-K1的主要软件支撑环境（选配）
 * Bianbu（进迭时空深度定制Linux），开源鸿蒙（OpenHarmony）5.1/6.1LTS
 * 支持C/C++、JAVA、JS、Pyhton编程
 * Sqlite及其它关系数据库
@@ -51,7 +67,7 @@ image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
 * Nginx（HTTP 服务器、反向代理服务器和负载均衡器）
 * 工业控制实时数据库（RTDB）
 
-== BPI-PAC-K1的主要工控软件组件（可选配）
+== BPI-PAC-K1的主要工控软件组件（选配）
 * PLC功能：基于Beremiz的IEC61131-3 开发环境（IDE）和运行时（RunTime）
 * 网关功能：300^+^工业协议库，包含国际/国家标准的电力、新能源、PLC、物联网协议，具有协议快速二次开发的框架
 * HMI功能：C/S架构与B/S架构的HMI编辑器与运行时程序，支持开源鸿蒙
@@ -62,38 +78,32 @@ image::/bpi-pac-k1/kernel_layer(150kb).png[kernel_layer(150kb).png,width=400px]
 * 基于上述功能的开放式数据接口（API）
 
 
-== BPI-PAC-K1的体系架构图
-依靠强大性能和丰富的接口，BPI-PAC-K1能够起到边缘侧数据处理与控制中心的作用。
-
-配合已具备的组件化工控软件，为面向不同现场需求的应用开发者，提供快速开发工业级产品的能力。
-
-image::/bpi-pac-k1/architecture(150kb).png[architecture(150kb).png,width=800px]
-
-
 = 硬件结构说明
 
-BPI-PAC-K1，由主控模块（Main Control Unit）+ 卡片式IO单元（IO Card Unit）构成。
+BPI-PAC-K1，由主控模块（Main Control Unit）+ 可拔插卡片式IO单元（IO Card Unit）构成。
+
+
+== 1、主控模块（Main Controller Unit）
+主控单元（Main Control Unit），由主控板（iController board）与耦合器板（iCoupler Board）构成，两者通过SPI总线相连，置于一个铝合金机壳（Main Control Unit）里。
 
 image::/bpi-pac-k1/主控+耦合器（150kb）.png[主控+耦合器（150kb）.png,width=800px]
 
-== 1、主控模块（Main Controller Unit）硬件原理
-主控单元（Main Control Unit），由主控板（iController board）与耦合器板（iCoupler Board）构成，独立封在一个铝合金机壳（Main Control Unit）里。
-
 Main Control Unit 实际上是一个可独立使用的高性能嵌入式微型工控机，具有一般工控机的所有功能。
 
-与一般工控机不同的是，Main Control Unit 通过与符合X-BUS总线标准的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
+与一般工控机不同的是，Main Control Unit 设计了符合X-BUS总线标准的接口，可与成组的可拔插卡片式IO模块连接，实现物理IO（AI/AO/DI/DO等）功能。
+
+BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块之间，可能需配置总线驱动模块）。
 
 Main Control Unit 与可拔插卡片式IO模块，统一安装在35mm DIN导轨上。
 
-image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
 
-image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
+== 2、主控板（iController）
 
-== 2、主控板（iController）+耦合器（iCoupler）硬件原理
 主控板与耦合器板通过SPI总线相连，共同构成主控模块（Controller Module）。
 主控模块（Control Module）中的耦合器板（iCoupler），
 
-BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块之间，可能需配置总线驱动模块）。
+image::/bpi-pac-k1/cs7200rv-icontroler-rv-v1.0_02(150kb).png[cs7200rv-icontroler-rv-v1.0_02(150kb).png,width=800px]
+
 
 
 
