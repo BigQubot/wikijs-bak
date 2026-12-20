@@ -23,9 +23,12 @@ link:https://developer.spacemit.com/[进迭时空（SpacemiT）官方开发者�
 == BPI-PAC-K1的构型与功能
 BPI-PAC-K1由一个主控单元（Main Control Unit）与一组按需选配的可拔插卡片式IO单元组成，单元之间通过X-BUS高速总线相连。
 
-主控单元（Main Control Unit）实现基于网口、串口、4G/5G、WIFI/BT的IoT通信与HMI（HDMI/USB）交互；卡片式IO单元实现电气IO（AI/AO/DI/DO等）接入。
+主控单元（Main Control Unit）实际上是一台高性能嵌入式信创工控机（IPC），可运行Linux及开源鸿蒙（OpenHarmony），实现基于网口、串口、4G/5G、WIFI/BT的IoT通信与HMI（HDMI/USB）交互。
 
 主控单元的CPU（同时包含GPU、VPU、AI能力），配合合适的DDR+eMMC+SSD，实现对数据（含视频）的南北向通信、数据综合处理、展示、及控制。 
+
+卡片式IO单元实现电气IO（AI/AO/DI/DO等）接入，与主控单元（Main Control Unix）交互。
+
 
 image::/bpi-pac-k1/front(150kb).png[front(150kb).png]
 
