@@ -33,6 +33,7 @@ BPI-PAC-K1由一个主控单元（Main Control Unit）与一组按需选配的�
 image::/bpi-pac-k1/front(150kb).png[front(150kb).png]
 
 
+
 == BPI-PAC-K1的体系架构图
 依靠强大性能和丰富的接口，BPI-PAC-K1能够成为边缘侧数据处理与控制的中心。
 
@@ -100,6 +101,7 @@ BPI-PAC-K1最多可连接32个IO模块（因驱动能力限制，多个IO模块�
 Main Control Unit 与可拔插卡片式IO模块，统一安装在35mm DIN导轨上。
 
 
+image::/bpi-pac-k1/back(150kb).png[back(150kb).png]
 == 2、主控板（iController）
 
 主控板与耦合器板通过SPI总线相连，共同构成主控模块（Controller Module）。
