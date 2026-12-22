@@ -6,7 +6,9 @@ image::/bpi-cm6/cm6-1-banner.jpg[cm6-1-banner.jpg, width=1000px]
 
 TIP: 进迭时空 K1 RISC-V link:/zh/BPI-F3/BananaPi_BPI-F3[香蕉派 BPI-F3] AI 单板计算机 +
 进迭时空 K1 RISC-V link:/zh/BPI-CM6/BananaPi_BPI-CM6[香蕉派 BPI-CM6] AI 计算机模组 +
-进迭时空 K1 RISC-V link:/zh/BPI-PAC-K1/BananaPi_BPI-PAC-K1[香蕉派 BPI-PAC-K1] 边缘侧工业控制+物联网融合应用控制器（PAC）
+进迭时空 K1 RISC-V link:/zh/BPI-PAC-K1/BananaPi_BPI-PAC-K1[香蕉派 BPI-PAC-K1] 边缘侧工业控制+物联网融合应用控制器（PAC） +
+进迭时空 K3 RISC-V link:/zh/BPI-SM10/BananaPi_BPI-SM10[香蕉派 BPI-SM10] AI Computer Module design +
+进迭时空 K3 RISC-V link:/zh/Pico-ITX/SpacemiT_Pico-ITX[香蕉派 BPI-Pico-ITX] AI Computer Module design
 
 == 关于进迭时空（SpacemiT）K1 8 核 RISC-V 芯片介绍
 
@@ -57,6 +59,18 @@ image::/bpi-cm6/cm6-interface.jpg[cm6-interface.jpg, width=1000px]
 
 
 == 硬件规格
+[options="header",cols="1,5",width="70%"]
+|=====
+2+| **Banana Pi BPI-CM6 RISC-V 核心板硬件规格**
+| CPU                               | SpacemiT K1 八核 X60 (RV64GCVB)，支持 RVA22、RVV1.0
+
+| AI                                | 2.0 TOPS（基于 RISC-V 核心）
+| GPU                               | IMG BXE-2-32 @ 819MHz，32KB SLC；支持 OpenGL ES 1.1/3.2、EGL 1.5、OpenCL 3.0、Vulkan 1.3
+| 内存                              | 4/8/16 GB LPDDR4（默认为 4GB）
+| 存储                              | 8/16/32/128 GB eMMC 闪存（默认为 16GB）
+| WiFi/蓝牙                         | 板载支持 RTL8852BS WiFi 6 / 蓝牙 5.2 模块
+|=====
+
 
 == BPI-CM6 产品图集
  
@@ -64,7 +78,166 @@ link:/en/BPI-CM6/Photo_BPI-CM6[Banana Pi BPI-CM6 Product photo gallery]
 
 == BPI-CM6 Block Diagram
 
-== BPI-CM6 PIN定义
+== BPI-CM6 核心板PIN定义
+.BPI-CM6 核心板引脚定义
+[%collapsible]
+====
+[cols="1,1,1,1"]
+|====
+|引脚|功能|引脚|功能
+|1|GND|2|GND
+|3|GBE0_MDI3_P|4|GBE0_MDI1_P
+|5|GBE0_MDI3_N|6|GBE0_MDI1_N
+|7|GND|8|GND
+|9|GBE0_MDI2_N|10|GBE0_MDI0_N
+|11|GBE0_MDI2_P|12|GBE0_MDI0_P
+|13|GND|14|GND
+|15|GBE0_LED_ACT|16|DEBUG_SOC_UART_RXD
+|17|GBE0_LED_LINK|18|DEBUG_SOC_UART_TXD
+|19|-|20|-
+|21|PI_LED_nActivity|22|GND
+|23|GND|24|GPIO_81
+|25|GPIO_126|26|GPIO_82
+|27|GPIO_114|28|GPIO_79_3V3
+|29|GPIO_113|30|GPIO_83
+|31|GPIO_112|32|GND
+|33|GND|34|GPIO_58
+|35|AP_I2C6_SCL|36|AP_I2C6_SDA
+|37|GPIO_50_3V3|38|SPI3_SCLK_3V3
+|39|SPI3_CS_3V3|40|SPI3_MISO_3V3
+|41|GPIO_49_3V3|42|GND
+|43|GND|44|SPI3_MOSI_3V3
+|45|GPIO_92|46|GPIO_73
+|47|GPIO_91|48|GPIO_72
+|49|GPIO_44|50|GPIO_71
+|51|R_UART0_RXD_3V3|52|GND
+|53|GND|54|GPIO_70
+|55|R_UART0_TXD_3V3|56|AP_I2C4_SCL_3V3
+|57|MMC1_CLK|58|AP_I2C4_SDA_3V3
+|59|GND|60|GND
+|61|MMC1_DATA3|62|MMC1_CMD
+|63|MMC1_DATA0|64|-
+|65|GND|66|GND
+|67|MMC1_DATA1|68|-
+|69|MMC1_DATA2|70|-
+|71|GND|72|-
+|73|CAM_MCLK0|74|GND
+|75|SD_PWREN|76|SD_CARD_DET
+|77|VDD_5V0|78|VDD_GPIO_REF
+|79|VDD_5V0|80|CAM_I2C0_SCL
+|81|VDD_5V0|82|CAM_I2C0_SDA
+|83|VDD_5V0|84|VCC3V3_GPIO
+|85|VDD_5V0|86|VCC3V3_GPIO
+|87|VDD_5V0|88|VCC1V8_GPIO
+|89|WL_REG_ON|90|VCC1V8_GPIO
+|91|BT_RESETN|92|CPU_RESET
+|93|MASKROM|94|IOBOARD_ID
+|95|PI_LED_nPWR|96|DSI_ID/ADC_KEY
+|97|CAMERA0_RST|98|GND
+|99|PWR_KEY|100|HUB_RST
+|101|USB0_OTG_ID|102|PCIEB_CLKREQn_3V3_CN
+|103|USB0_DN|104|USB1_DP
+|105|USB0_DP|106|USB1_DN
+|107|GND|108|GND
+|109|PCIEB_PERSTn_3V3_CN|110|PCIEB_REFCLK_P
+|111|-|112|PCIEB_REFCLK_N
+|113|GND|114|GND
+|115|MIPI_CSI1_D0N|116|PCIEB_RX0P
+|117|MIPI_CSI1_D0P|118|PCIEB_RX0N
+|119|GND|120|GND
+|121|MIPI_CSI1_D1N|122|PCIEB_TX0P
+|123|MIPI_CSI1_D1P|124|PCIEB_TX0N
+|125|GND|126|GND
+|127|MIPI_CSI1_CLKN|128|MIPI_CSI3_D0N
+|129|MIPI_CSI1_CLKP|130|MIPI_CSI3_D0P
+|131|GND|132|GND
+|133|MIPI_CSI1_D2N|134|MIPI_CSI3_D1N
+|135|MIPI_CSI1_D2P|136|MIPI_CSI3_D1P
+|137|GND|138|GND
+|139|MIPI_CSI1_D3N|140|MIPI_CSI3_CLKN
+|141|MIPI_CSI1_D3P|142|MIPI_CSI3_CLKP
+|143|-|144|GND
+|145|-|146|-
+|147|-|148|-
+|149|-|150|GND
+|151|HDMI_CEC|152|-
+|153|HDMI_HPD|154|-
+|155|GND|156|GND
+|157|-|158|-
+|159|-|160|-
+|161|GND|162|GND
+|163|-|164|-
+|165|-|166|-
+|167|GND|168|GND
+|169|-|170|HDMI_TX2P
+|171|-|172|HDMI_TX2N
+|173|GND|174|GND
+|175|MIPI_DSI1_LANE0_DN|176|HDMI_TX1P
+|177|MIPI_DSI1_LANE0_DP|178|HDMI_TX1N
+|179|GND|180|GND
+|181|MIPI_DSI1_LANE1_DN|182|HDMI_TX0P
+|183|MIPI_DSI1_LANE1_DP|184|HDMI_TX0N
+|185|GND|186|GND
+|187|MIPI_DSI1_CLK_N|188|HDMI_TXCP
+|189|MIPI_DSI1_CLK_P|190|HDMI_TXCN
+|191|GND|192|GND
+|193|MIPI_DSI1_LANE2_DN|194|MIPI_DSI1_LANE3_DN
+|195|MIPI_DSI1_LANE2_DP|196|MIPI_DSI1_LANE3_DP
+|197|GND|198|GND
+|199|HDMI_SDA|200|HDMI_SCL
+|201|GND|202|GND
+|203|PCIEA_REFCLK_N|204|QSPI_CS1
+|205|PCIEA_REFCLK_P|206|QSPI_CLK
+|207|GND|208|GND
+|209|USB3_RXN|210|QSPI_DATA0
+|211|USB3_RXP|212|QSPI_DATA1
+|213|GND|214|GND
+|215|USB3_TXN|216|QSPI_DATA2
+|217|USB3_TXP|218|QSPI_DATA3
+|219|GND|220|GND
+|221|MIPI_CSI3_D3N|222|GMAC1_RXDV
+|223|MIPI_CSI3_D3P|224|GMAC1_RXD0
+|225|GND|226|GMAC1_RXD1
+|227|MIPI_CSI3_D2N|228|GMAC1_RXCLK
+|229|MIPI_CSI3_D2P|230|GMAC1_RXD2
+|231|GND|232|GMAC1_RXD3
+|233|MIPI_CSI2_CLKN|234|GND
+|235|MIPI_CSI2_CLKP|236|GMAC1_TXD0
+|237|GND|238|GMAC1_TXD1
+|239|ALDO2_2V8|240|GMAC1_TXCLK
+|241|ALDO2_2V8|242|GMAC1_TXD2
+|243|ALDO3_2V8|244|GMAC1_TXD3
+|245|ALDO3_2V8|246|GMAC1_TXEN
+|247|DLDO2_1V2|248|GND
+|249|DLDO2_1V2|250|GMAC1_MDC
+|251|DLDO3_1V8|252|GMAC1_MDIO
+|253|DLDO3_1V8|254|GMAC1_INT_N
+|255|VCC_RTC|256|GMAC1_RSTn_L
+|257|GPIO_110|258|GND
+|259|GPIO_115|260|GPADC3
+|261|GPIO_116|262|P1_GPIO1
+|263|PCIEC_WAKEn_3V3_CN|264|I2S0_SYSCLK
+|265|PCIEC_PERSTn_3V3_CN|266|I2S0_IN
+|267|GND|268|I2S0_OUT
+|269|PCIEC_TX1N|270|I2S0_SCLK
+|271|PCIEC_TX1P|272|I2S0_LRCK
+|273|GND|274|GND
+|275|PCIEC_RX1N|276|USB2_DN
+|277|PCIEC_RX1P|278|USB2_DP
+|279|GND|280|GND
+|281|PCIEC_RX0N|282|CA_EEPROM_SDA
+|283|PCIEC_RX0P|284|CA_EEPROM_SCL
+|285|GND|286|GND
+|287|PCIEC_TX0N|288|PCIEB_RX1N
+|289|PCIEC_TX0P|290|PCIEB_RX1P
+|291|GND|292|GND
+|293|PCIEC_REFCLK_N|294|PCIEB_TX1N
+|295|PCIEC_REFCLK_P|296|PCIEB_TX1P
+|297|GND|298|GND
+|299|PCIEC_CLKREQn_3V3_CN|300|PCIEB_WAKEn_3V3_CN
+
+====
+
 
 = BPI-CM6 IO 接口板
 
@@ -88,6 +261,111 @@ link:/en/BPI-CM6/Photo_BPI-CM6[Banana Pi BPI-CM6 Product photo gallery]
 image::/bpi-cm6/cm6-io-interface.jpg[cm6-io-interface.jpg, width=1000px]
 
 == GPIO 定义
+
+.BPI-CM6 IO板 26引脚定义
+[%collapsible]
+====
+[options="header",cols="1,1,1,1,1,1"]
+|====
+6+| BPI-CM6 IO板 26引脚定义
+|GPIO	|功能|	引脚	|引脚	|功能	|GPIO
+| | VDD_3V3 | 1 | 2 | VDD_5V0 | 
+|GPIO52 | AP_I2C4_SDA_3V3 | 3 | 4 | VDD_5V0 |
+|GPIO51 | AP_I2C4_SCL_3V3 | 5 | 6 | GND |
+| GPIO_70 | PWM | 7 | 8 | R_UART0_TXD_3V3 | GPIO47
+|  | GND | 9 | 10 | R_UART0_RXD_3V3 | GPIO48
+| GPIO_71 | UART1_TXD | 11 | 12 | PCM_BITCLK | GPIO_44
+| GPIO_72 | UART1_RXD | 13 | 14 | GND |
+| GPIO_73 | GPIO22 | 15 | 16 | UART0_RTS | GPIO_91
+| | VDD_3V3 | 17 | 18 | UART0_CTS | GPIO_92
+| GPIO77 | SPI3_MOSI_3V3 | 19 | 20 | GND | 
+| GPIO78 | SPI3_MISO_3V3 | 21 | 22 | GPIO_49_3V3 | GPIO49
+| GPIO75 |  SPI3_SCLK_3V3 | 23 | 24 | SPI3_CS_3V3 | GPIO76
+| | GND | 25 | 26 | GPIO_50_3V3 | GPIO50
+|====
+====
+
+.BPI-CM6 IO 板 MIPI DSI引脚
+[%collapsible]
+====
+[options="header",cols="1,1,1,1"]
+|====
+4+| BPI-CM6 IO 板 MIPI DSI引脚
+|功能|	引脚	| 引脚	|功能
+| MIPI_DSI1_LANE0_DN | 1 | 2 | MIPI_DSI1_LANE0_DP
+| GND | 3 | 4 | MIPI_DSI1_LANE1_DN
+| MIPI_DSI1_LANE1_DP | 5 | 6 | GND 
+| MIPI_DSI1_CLK_N | 7 | 8 | MIPI_DSI1_CLK_P
+| GND | 9 | 10 | MIPI_DSI1_LANE2_DN
+| MIPI_DSI1_LANE2_DP | 11 | 12 | GND 
+| MIPI_DSI1_LANE3_DN | 13 | 14 | MIPI_DSI1_LANE3_DP 
+| GND | 15 | 16 | MIPI_DSI0_ADC_1P8V
+| MIPI_DSI0_PWREN_1P8/3P3V | 17 | 18 | MIPI_DSI0_RSTn_1P8/3P3V
+| MIPI_DSI0_BLEN_1P8/3P3V | 19 | 20 | MIPI_DSI0_BLPWM_1P8/3P3V
+|GND | 21 | 22 | MIPI_DSI0_cTP_INT_1P8V
+| MIPI_DSI0_cTP_RST_1P8V | 23 | 24 | MIPI_DSI0_cTP_SCL_1P8V
+| MIPI_DSI0_cTP_SDA_1P8V | 25 | 26 | VDDIO-DSI0
+| GND |27 | 28 | GND
+| VDD5P0V-DSI0 | 29 | 30 | VDD5P0V-DSI0
+| VDD5P0V-DSI0 | 31 |  | 
+|====
+====
+
+.BPI-CM6 IO 板 MIPI CSI0引脚
+[%collapsible]
+====
+[options="header",cols="1,1,1,1"]
+|====
+4+| BPI-CM6 IO 板 MIPI CSI0引脚
+|功能|	引脚	|引脚	|功能
+| MIPI_CSI1_D3N | 1 | 2 | MIPI_CSI1_D3P
+| GND | 3 | 4 | MIPI_CSI1_D2N
+| MIPI_CSI1_D2P | 5 | 6 | GND 
+|  | 7 | 8 | 
+| GND | 9 | 10 | MIPI_CSI1_D1N
+| MIPI_CSI1_D1P | 11 | 12 | GND 
+| MIPI_CSI1_D0N | 13 | 14 | MIPI_CSI1_D0P 
+| GND | 15 | 16 | MIPI_CSI1_CLKN
+| MIPI_CSI1_CLKP | 17 | 18 | GND
+| MIPI_CSIA_MCLK_1P8V | 19 | 20 | MIPI_CSIA_PWDN_1P8V
+|MIPI_CSIA_RST_1P8V | 21 | 22 | MIPI_CSIA_SCL_1P8V
+| MIPI_CSIA_SDA_1P8V | 23 | 24 | GND
+|  | 25 | 26 | 
+|  |27 | 28 | 
+|  | 29 | 30 | VCC1V8_CSI0
+| GND | 31 | 32 | GND
+| VCC3V3_CSI0 | 33 | 34 | VCC3V3_CSI0
+| VCC3V3_CSI0 | 35 | |
+|====
+====
+
+.BPI-CM6 IO 板 MIPI CSI1引脚
+[%collapsible]
+====
+[options="header",cols="1,1,1,1"]
+|====
+4+|BPI-CM6 IO 板 MIPI CSI1引脚
+|功能|	引脚	|引脚	|功能
+| MIPI_CSI3_D3N | 1 | 2 | MIPI_CSI3_D3P
+| GND | 3 | 4 | MIPI_CSI3_D2N
+| MIPI_CSI3_D2P | 5 | 6 | GND 
+| MIPI_CSI2_CLKN | 7 | 8 | MIPI_CSI2_CLKP
+| GND | 9 | 10 | MIPI_CSI3_D1N
+| MIPI_CSI3_D1P | 11 | 12 | GND 
+| MIPI_CSI3_D0N | 13 | 14 | MIPI_CSI3_D0P 
+| GND | 15 | 16 | MIPI_CSI3_CLKN
+| MIPI_CSI3_CLKP | 17 | 18 | GND
+| MIPI_CSIB_MCLK_1P8V | 19 | 20 | MIPI_CSIB_PWDN_1P8V
+|MIPI_CSIB_RST_1P8V | 21 | 22 | MIPI_CSIB_SCL_1P8V
+| MIPI_CSIB_SDA_1P8V | 23 | 24 | GND
+| MIPI_CSID_MCLK_1P8V | 25 | 26 | MIPI_CSID_PWDN_1P8V
+| MIPI_CSID_RST_1P8V |27 | 28 | MIPI_CSID_SCL_1P8V
+| MIPI_CSID_SDA_1P8V | 29 | 30 | VCC1V8_CSI1
+| GND | 31 | 32 | GND
+| VCC3V3_CSI1 | 33 | 34 | VCC3V3_CSI1
+| VCC3V3_CSI1 | 35 | |
+|====
+====
 
 = 开发
 
@@ -125,6 +403,29 @@ TIP: link:https://developer.spacemit.com/#/documentation?token=DBd4wvqoqi2fiqkiE
 
 TIP: Banana Pi BPI-CM6 deepseek demo https://docs.banana-pi.org/zh/BPI-CM6/BananaPi_BPI-CM6 
 
+== 硬件资料
+
+TIP: CM6 BPI-CM6 核心板原理图和位示图
+
+Baidu:  https://pan.baidu.com/s/13UTY_qM4gGuVxsZ9U7_Xpw?pwd=8888 (pincode: 8888) 
+
+Google:
+https://drive.google.com/drive/folders/15j8saZSu0cWAiBQciM-7Lhg6B-hrK5KW?usp=sharing
+
+TIP: CM6 DXF文件
+
+Baidu:  https://pan.baidu.com/s/11n8yRK08vsZxHgQDDfpcHA?pwd=8888 code: 8888
+
+Google: https://drive.google.com/file/d/1yDPR4kPHx8h1SmNCS2hjaT6iuehXXKTQ/view?usp=sharing
+
+TIP: CM6 底板原理图和位示图
+
+Baidu:  https://pan.baidu.com/s/11O_87nKbIgS_xicsMcVbkQ?pwd=8888 (pincode: 8888)
+
+Google: https://drive.google.com/drive/folders/1VwRMNDRAgObni_CIwOuLQ8c1SViLPSwy?usp=sharing
+
+TIP: link:https://developer.spacemit.com/#/documentation?token=DBd4wvqoqi2fiqkiERTcbEDknBh[SpacemiT K1 chip datasheet]
+
 = 系统镜像
 
 == 工具链
@@ -133,12 +434,51 @@ TIP: Windows PC: https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=
 
 TIP: Linux PC: https://download.banana-pi.dev/d/ca025d76afd448aabc63/files/?p=%2FTools%2Fimage_download_tools%2Ftitantools_for_linux-1.0.35-beta.zip
 
-== 镜像下载:
+== 镜像下载
+
+== LINUX
+=== Ubuntu
+
+NOTE: Armbian-bpi-SpacemiT_24.5.0-trunk_Bananapicm6io_6.6.63.img(jammy and noble)
+
+百度云盘: https://pan.baidu.com/s/1FvwoIuL9PNtfSmqv_aPnBg?pwd=8888 (提取码: 8888)
+
+谷歌云盘: https://drive.google.com/drive/folders/1uGfWHybLDUH67r18GbvQ9RKwAsxD9HzN?usp=sharing
+
+=== Debian
+
+NOTE: 20260109-debian-13-desktop-bpi-cm6.img.xz
+
+百度云盘: https://pan.baidu.com/s/1jkgeRBEdHSDlTQMxuG6OMA?pwd=8888 (提取码: 8888)
+
+谷歌云盘: https://drive.google.com/file/d/1sTMJ-w0yiEhBmE0SCuB5CYsxTw63GUr1/view?usp=sharing
+
+NOTE: Armbian-bpi-SpacemiT_24.5.0-trunk_Bananapicm6io_sid_current_6.6.63.img
+
+百度云盘: https://pan.baidu.com/s/1roeCrLGp9RcX_5IODPeBqg?pwd=8888 (提取码: 8888)
+
+谷歌云盘: https://drive.google.com/drive/folders/1LjbfuzcKjpNV55ryXHVRiHthc9I-Wn3l?usp=sharing
+
+== Armbian
+
+NOTE: Armbian_Noble_bpi-cm6_20260924-rc5
+
+WARNING: 请仔细区分 SD 卡镜像与 eMMC 镜像；切勿刷入错误的镜像。
+
+百度云盘: https://pan.baidu.com/s/1UGsHZyv3efel9XhisUKdRA?pwd=8888 code: 8888 
+
+谷歌云盘: https://drive.google.com/drive/folders/1z_XwLZf-Ln1fn-pIaQoYRpGERwkcACL6?usp=sharing
+
+== Bianbu
+
+NOTE: 20260109-bianbu-lxqt-v2.3-bpi-cm6.img.xz
+
+百度云盘: https://pan.baidu.com/s/1vTiWij966w66a9Qkm3MTJQ?pwd=8888 (pincode: 8888) 
+
+谷歌云盘: https://drive.google.com/file/d/1e_FEqCNwOYHuUwE1HZ3IPP221RSoVMXv/view?usp=sharing
 
 
 = 问答
-
-
 
 = 样品购买
 
