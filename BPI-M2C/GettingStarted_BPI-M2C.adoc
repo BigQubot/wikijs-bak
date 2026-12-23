@@ -24,7 +24,6 @@ WARNING: The M2C Linux flashing tool only supports PAC packages.
 
 Set the board DIP switch to eMMC boot mode, then run:
 
-[source,shell]
 ```sh
 sudo ./Yunji -pac /path/M2C.pac
 ```
@@ -35,7 +34,6 @@ TIP: After running the command, press and hold the flashing key on the board, th
 
 Set the board DIP switch to SD boot mode, then run:
 
-[source,shell]
 ----
 sudo ./Yunji -Application 1 -pac /path/M2C.pac
 ----
