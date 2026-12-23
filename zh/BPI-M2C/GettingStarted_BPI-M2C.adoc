@@ -111,7 +111,7 @@ image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
 +
 image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
 
-== 将 PAC 安装到 SD -Windows
+== 将 PAC 烧录到 SD -Windows
 
 使用 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]工具刷写pac包
 
@@ -173,7 +173,7 @@ image::/bpi-m2c/bpi-m2c-sd-linux_1.jpg[bpi-m2c-sd-linux_1.jpg]
 
 . 连接电源适配器，给设备上电启动。
 
-== 安装镜像到 eMMC
+== 将 PAC 烧录到 EMMC -Windows
 
 使用ResearchDownload工具刷写pac包
 
