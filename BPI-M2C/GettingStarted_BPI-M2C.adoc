@@ -138,6 +138,7 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 . Once the flashing process is complete, click "Pause" and disconnect the M2C from the PC.
 +
+image::/bpi-m2c/bpi-m2c-flash-sd-2_.jpg[bpi-m2c-flash-sd-2_.jpg]
 
 . Connect the power adapter to boot up the device.
 
@@ -151,6 +152,8 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 ```
 sudo ./Yunji -Application 1 -pac /your-actual-path/M2C.pac
 ```
++
+image::/bpi-m2c/bpi-m2c-sd-linux_1.jpg[bpi-m2c-sd-linux_1.jpg]
 
 . Hold down the programming button on the M2C, then connect the M2C to your PC using a USB-A to Type-C cable.
 
