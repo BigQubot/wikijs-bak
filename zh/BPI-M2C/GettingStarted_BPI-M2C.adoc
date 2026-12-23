@@ -221,7 +221,7 @@ sudo ./Yunji -pac /path/M2C.pac
 
 image::/bpi-m2c/bpi-m2c-emmc-linux_1.jpg[bpi-m2c-emmc-linux_1.jpg]
 
-== 使用 SD 卡安装镜像（方法二）
+== 将 Image 烧录到 SD 卡
 
 使用 https://imager.armbian.com/#downloads[Armbian Image] 工具刷写 img 镜像
 
@@ -245,6 +245,8 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager5.jpg[bpi-m2c-flash-sd-2_armbia
 
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager7.jpg[bpi-m2c-flash-sd-2_armbian_imager7.jpg]
+
+== 将 Image 烧录到 EMMC 卡
 
 
 == 查询系统信息
