@@ -4,7 +4,7 @@ Banana Pi BPI-M2C is Banana Pi’s new generation single board computer, equippe
 
 TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 
-= Prepare
+== Prepare
 
 - Prepare 8G/above TF card, USB-Serial cable, Ubuntu System.
 -  5V3A type-c adapter power supply
@@ -17,7 +17,7 @@ TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 
 WARNING: **The BPI-M2C comes with PAC firmware pre-flashed onto its eMMC. Additionally, specific partitions on the eMMC contain critical data—such as NV files, cryptographic keys, serial numbers (SN), and MAC addresses—that are unique to each individual board; therefore, these files must not be interchanged between boards. Upon receiving your board, please install the necessary drivers immediately and back up the data stored on the device to prevent any potential loss.**
 
-= Install the Driver
+== Install the Driver
 
 Download the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[DPInst] driver
 
@@ -33,7 +33,7 @@ image::/bpi-m2c/bpi-m2c-install-driver_3.jpg[bpi-m2c-install-driver_3.jpg]
 +
 image::/bpi-m2c/bpi-m2c-install-driver_4.jpg[bpi-m2c-install-driver_4.jpg]
 
-= Back up files such as NV data
+== Back up files such as NV data
 
 Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
 
@@ -67,7 +67,7 @@ image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
 +
 image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
 
-= NV Data Recovery
+== NV Data Recovery
 
 . Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
 
@@ -101,7 +101,7 @@ image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
 +
 image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
 
-= Install PAC to SD - Windosws
+== Install PAC to SD - Windosws
 
 Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
@@ -141,7 +141,7 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
 . Connect the power adapter to boot up the device.
 
-= Install PAC to SD - Linux
+== Install PAC to SD - Linux
 . Download the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[Yunji] archive and extract its contents. Also, download the PAC file you intend to flash.
 
 . Set the DIP switch on the M2C to the "ON" position, and insert an SD card that has been low-level formatted.
@@ -158,7 +158,7 @@ sudo ./Yunji -Application 1 -pac /your-actual-path/M2C.pac
 
 . Connect the power adapter to boot up the device.
 
-= Install PAC with eMMC -Windows
+== Install PAC with eMMC -Windows
 
 Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
@@ -193,7 +193,7 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
 
-= Install PAC with eMMC - Linux
+== Install PAC with eMMC - Linux
 
 Set the board DIP switch to eMMC boot mode, then run:
 
@@ -202,7 +202,7 @@ sudo ./Yunji -pac /path/M2C.pac
 ```
 
 
-= Install Image with SD
+== Install Image with SD
 
 Use the https://imager.armbian.com/#downloads[Armbian Image] tool to flash the img image.
 
@@ -227,7 +227,7 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager5.jpg[bpi-m2c-flash-sd-2_armbia
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager7.jpg[bpi-m2c-flash-sd-2_armbian_imager7.jpg]
 
-= Install Image with eMMC
+== Install Image with eMMC
 
 
 
