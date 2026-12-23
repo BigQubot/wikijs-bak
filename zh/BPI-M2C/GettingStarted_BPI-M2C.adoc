@@ -29,8 +29,6 @@ WARNING: M2C Linux系统的烧录工具，PAC包才能用。
 
 === 烧录 EMMC
 
-[source,shell]
-
 将板卡拨码切换为 EMMC 启动模式，然后执行：
 
 ```sh
@@ -43,7 +41,6 @@ TIP: 执行命令后，按住板子的烧录键，然后通过 USB-A 转 Type-C 
 
 将板卡拨码切换为 SD 启动模式，然后执行：
 
-[source,shell]
 ```sh
 sudo ./Yunji -Application 1 -pac /路径/M2C.pac
 ```
