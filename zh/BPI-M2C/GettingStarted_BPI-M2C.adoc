@@ -151,6 +151,28 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_.jpg[bpi-m2c-flash-sd-2_.jpg]
 
+. 连接电源适配器，给设备上电启动。
+
+== 将 PAC 烧录到 SD 卡 -Linux
+
+. 下载 link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[Yunji] 工具包并解压。同时，下载你准备烧录的 PAC 文件。
+
+. 将 M2C 上的拨码开关拨到 “ON” 位置，并插入一张已完成低级格式化的 SD 卡。
+
+. 执行以下命令（请将路径替换为实际文件路径）：
++
+```sh
+sudo ./Yunji -Application 1 -pac /your-actual-path/M2C.pac
+```
++
+image::/bpi-m2c/bpi-m2c-sd-linux_1.jpg[bpi-m2c-sd-linux_1.jpg]
+
+. 按住 M2C 上的烧录按键，然后使用 USB-A 转 Type-C 数据线将 M2C 连接到电脑。
+
+. 等待烧录完成，然后断开 M2C 与电脑的连接。
+
+. 连接电源适配器，给设备上电启动。
+
 == 安装镜像到 eMMC
 
 使用ResearchDownload工具刷写pac包
