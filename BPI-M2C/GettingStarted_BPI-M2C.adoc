@@ -289,6 +289,8 @@ ip addr show eth0
 ip route
 ```
 
+image::/bpi-m2c/bpi-m2c_check_ethernet_1.jpg[bpi-m2c_check_ethernet_1.jpg]
+
 To manually request a new DHCP address, run the following commands:
 
 ```
@@ -301,6 +303,8 @@ cat /sys/class/net/eth0/operstate
 cat /sys/class/net/eth0/speed
 cat /sys/class/net/eth0/duplex
 ```
+
+image::/bpi-m2c/bpi-m2c_check_ethernet_2.jpg[bpi-m2c_check_ethernet_2.jpg]
 
 == Wi-Fi
 
@@ -450,6 +454,8 @@ Once you have confirmed that your development computer and the BPI-M2C can commu
 ssh root@xxx.xxx.xxx.xxx
 ```
 
+image::/bpi-m2c/bpi-m2c_check_ssh.jpg[bpi-m2c_check_ssh.jpg]
+
 Upon your first connection, the host fingerprint will be displayed. After verifying that the address is correct, type `yes`.
 
 [IMPORTANT]
@@ -467,6 +473,8 @@ ip addr show eth0
 ps | grep '[s]shd'
 netstat -lnt 2>/dev/null | grep ':22'
 ```
+
+image::/bpi-m2c/bpi-m2c_check_ssh_1.jpg[bpi-m2c_check_ssh_1.jpg]
 
 If the SSH service is not running, you can attempt to start it from the serial console terminal:
 
@@ -500,6 +508,8 @@ df -h
 mount
 ```
 
+image::/bpi-m2c/bpi-m2c_check_cpu_emmc_ram.jpg[bpi-m2c_check_cpu_emmc_ram.jpg]
+
 == Checking Temperature
 
 List temperature sensors:
@@ -510,6 +520,8 @@ printf '%s: ' "$(cat "$zone/type" 2>/dev/null)"
 cat "$zone/temp" 2>/dev/null
 done
 ```
+
+image::/bpi-m2c/bpi-m2c_check_temp.jpg[bpi-m2c_check_temp.jpg]
 
 For most nodes, the value is in thousandths of a degree Celsius (e.g., `45000` represents approximately 45 °C); refer to the `type` associated with each node for the specific meaning.
 
@@ -522,6 +534,8 @@ dmesg | tail -n 30
 lsusb
 lsblk
 ```
+
+image::/bpi-m2c/bpi-m2c_check_usb.jpg[bpi-m2c_check_usb.jpg]
 
 Example of mounting a USB flash drive:
 
