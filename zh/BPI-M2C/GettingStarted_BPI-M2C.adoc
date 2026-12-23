@@ -211,6 +211,16 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_.jpg[bpi-m2c-flash-sd-2_.jpg]
 
+== 将 PAC 烧录到 EMMC -Linux
+
+将板卡拨码开关设置为 eMMC 启动模式，然后执行：
+
+```sh
+sudo ./Yunji -pac /path/M2C.pac
+```
+
+image::/bpi-m2c/bpi-m2c-emmc-linux_1.jpg[bpi-m2c-emmc-linux_1.jpg]
+
 == 使用 SD 卡安装镜像（方法二）
 
 使用 https://imager.armbian.com/#downloads[Armbian Image] 工具刷写 img 镜像
