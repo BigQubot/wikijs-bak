@@ -23,44 +23,7 @@ TIP: 更多信息请访问： link:/zh/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2
 
 - 使用 USB 转串口线（3.3V TTL，波特率=921600）连接到 BPI-M2C 的调试控制台。接线：G=GND；RX 接 BPI-M2C 的 TX ；TX 接 BPI-M2C 的 RX 。
 
-== Linux系统烧录
 
-烧录前准备
-
-* 准备好对应版本的 M2C PAC 包。
-* 确认已安装 Yunji 烧录工具并具备可执行权限。
-* 准备好 USB-A 转 Type-C 数据线。
-* 根据烧录目标，将板卡拨码切换为 EMMC 或 SD 启动模式。
-
-WARNING:  M2C Linux系统的烧录工具仅支持 PAC 包，请确认使用与板卡硬件版本匹配的 PAC 包。
-
-=== 烧录 EMMC
-
-将板卡拨码切换为 EMMC 启动模式，然后执行：
-
-```sh
-sudo ./Yunji -pac /路径/M2C.pac
-```
-
-执行命令后，按住板子的烧录键，然后通过 USB-A 转 Type-C 线连接到电脑，等待工具识别设备并完成烧录。
-
-=== 烧录 SD 卡
-
-将板卡拨码切换为 SD 启动模式，然后执行：
-
-```sh
-sudo ./Yunji -Application 1 -pac /路径/M2C.pac
-```
-
-`-Application 1` 需要放在 `-pac` 参数前面。执行后按住板子烧录键，再通过 USB-A 转 Type-C 线连接电脑，等待烧录完成。
-
-
-- 注意事项
-
-* 烧录前确认拨码状态与目标存储介质一致（EMMC 或 SD）。
-* 烧录过程中不要断开 USB 线或切断板卡电源。
-* 若工具提示识别失败，请确认 USB 线连接正常，并重新按住烧录键后再连接电脑。
-* 烧录完成后，根据启动模式切换拨码或断电重启，验证系统是否正常启动。
 
 == 安装 DPlnst 驱动
 
@@ -77,6 +40,76 @@ image::/bpi-m2c/bpi-m2c-install-driver_3.jpg[bpi-m2c-install-driver_3.jpg]
 . 等待安装完成后点击完成
 +
 image::/bpi-m2c/bpi-m2c-install-driver_4.jpg[bpi-m2c-install-driver_4.jpg]
+
+== 备份 NV 数据等文件
+
+打开 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]刷机工具。
+
+WARNING: 使用备份和恢复需要用到的pac包必须和M2C使用的是一样的
+
+. 点击左上角的“加载数据包”按钮，在电脑中选择你需要烧录的 pac 固件文件。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. 点击 "设置"，然后点击"Main Page"，只勾选"FDL1"和"FDL2"。
++
+image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
+
+. 点击 “Flash Operations”, 然后勾选“Active Read Flash”、“nr_fixnv1”、“prodnv”和“miscdata”。
++
+WARNING: （nr_fixnv1需要修改size改为0x1800000）
++
+image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
+
+. 等待烧录完成
++
+image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
+
+. 烧录完成
++
+image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
+
+. 备份后的文件可以在刷机工具所在目录的 ReadFlash 文件夹中查看。
++
+image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
+
+== NV 数据恢复
+
+. 打开 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]刷机工具。
+
+WARNING: 使用备份和恢复需要用到的pac包必须和M2C使用的是一样的
+
+. 点击左上角的“加载数据包”按钮，在电脑中选择你需要烧录的 pac 固件文件。
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. 点击 "设置"，然后点击"Main Page"，只勾选"FDL1"、"FDL2"、“NV_NR”和“ProdNV”。（这里“NV_NR”对应的文件是上面备份出的 QogirN6Pro_PS_lic_CT_POS_7885_Customer_nvitem_COM29.bin，“ProdNV”对应的镜像是上面备份出的 prodnv_COM29）
++
+image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
+
+. 点击 "Backup"，取消勾选“NV_NR”、“ProdNV”和“PhaseCheck”。
++
+image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
+
+. 点击 "Flash Operations"，然后勾选“Active Write Flash”，并手动添加 miscdata 及对应的备份文件，并勾选添加的行。（miscdata 对应的文件是上面备份出来的 miscdata_COM29.bin文件）
++
+image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
+
+. 弹出没有备份 IMEI 的警告，点击“是”继续。 
++
+image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
+
+. 点击开始等待恢复完成
++
+image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
 
 == 使用 SD 卡安装镜像（方法一）
 
@@ -181,75 +214,6 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager5.jpg[bpi-m2c-flash-sd-2_armbia
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager7.jpg[bpi-m2c-flash-sd-2_armbian_imager7.jpg]
 
-== 备份 NV 数据等文件
-
-打开 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]刷机工具。
-
-WARNING: 使用备份和恢复需要用到的pac包必须和M2C使用的是一样的
-
-. 点击左上角的“加载数据包”按钮，在电脑中选择你需要烧录的 pac 固件文件。
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
-
-. 点击 "设置"，然后点击"Main Page"，只勾选"FDL1"和"FDL2"。
-+
-image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
-
-. 点击 “Flash Operations”, 然后勾选“Active Read Flash”、“nr_fixnv1”、“prodnv”和“miscdata”。
-+
-WARNING: （nr_fixnv1需要修改size改为0x1800000）
-+
-image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
-
-. 等待烧录完成
-+
-image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
-
-. 烧录完成
-+
-image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
-
-. 备份后的文件可以在刷机工具所在目录的 ReadFlash 文件夹中查看。
-+
-image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
-
-== NV 数据恢复
-
-. 打开 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]刷机工具。
-
-WARNING: 使用备份和恢复需要用到的pac包必须和M2C使用的是一样的
-
-. 点击左上角的“加载数据包”按钮，在电脑中选择你需要烧录的 pac 固件文件。
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
-
-. 点击 "设置"，然后点击"Main Page"，只勾选"FDL1"、"FDL2"、“NV_NR”和“ProdNV”。（这里“NV_NR”对应的文件是上面备份出的 QogirN6Pro_PS_lic_CT_POS_7885_Customer_nvitem_COM29.bin，“ProdNV”对应的镜像是上面备份出的 prodnv_COM29）
-+
-image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
-
-. 点击 "Backup"，取消勾选“NV_NR”、“ProdNV”和“PhaseCheck”。
-+
-image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
-
-. 点击 "Flash Operations"，然后勾选“Active Write Flash”，并手动添加 miscdata 及对应的备份文件，并勾选添加的行。（miscdata 对应的文件是上面备份出来的 miscdata_COM29.bin文件）
-+
-image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
-
-. 弹出没有备份 IMEI 的警告，点击“是”继续。 
-+
-image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
-
-. 点击开始等待恢复完成
-+
-image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
 
 == 查询系统信息
 
