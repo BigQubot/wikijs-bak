@@ -23,11 +23,29 @@ TIP: 更多信息请访问： link:/zh/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2
 
 - 使用 USB 转串口线（3.3V TTL，波特率=921600）连接到 BPI-M2C 的调试控制台。接线：G=GND；RX 接 BPI-M2C 的 TX ；TX 接 BPI-M2C 的 RX 。
 
-== Linux系统烧录 EMMC 和 SD 卡
+== Linux系统烧录
 
-WARNING: M2C linux系统的烧录工具，PAC包才能用。
+WARNING: M2C Linux系统的烧录工具，PAC包才能用。
 
+=== 烧录 EMMC
 
+[source,shell]
+```sh
+sudo ./Yunji -pac /路径/M2C.pac
+```
+
+TIP: 执行命令后，按住板子的烧录键，然后通过 USB-A 转 Type-C 线连接到电脑，等待工具识别并完成烧录。
+
+=== 烧录 SD 卡
+
+将板卡拨码切换为 SD 启动模式，然后执行：
+
+[source,shell]
+```sh
+sudo ./Yunji -Application 1 -pac /路径/M2C.pac
+```
+
+TIP: 注意：`-Application 1` 需要放在 `-pac` 参数前面。执行后按住板子烧录键，再通过 USB-A 转 Type-C 线连接电脑，等待烧录完成。
 
 
 == 安装 DPlnst 驱动
