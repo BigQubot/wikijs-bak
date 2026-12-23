@@ -55,7 +55,7 @@ sudo ./Yunji -Application 1 -pac /路径/M2C.pac
 `-Application 1` 需要放在 `-pac` 参数前面。执行后按住板子烧录键，再通过 USB-A 转 Type-C 线连接电脑，等待烧录完成。
 
 
- 注意事项
+- 注意事项
 
 * 烧录前确认拨码状态与目标存储介质一致（EMMC 或 SD）。
 * 烧录过程中不要断开 USB 线或切断板卡电源。
