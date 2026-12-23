@@ -16,7 +16,31 @@ TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 - link:/en/BPI-M2C/BananaPi_BPI-M2C#_system_image[Download the image] to be burned
 - Using your USB-Serial cable(3.3V TTL,Baud=921600) Connect to debug console on BPI-M2C G=GND; RX=BPI-M2C input; TX=BPI-M2C output0
 
+=== Linux System Flashing
 
+WARNING: The M2C Linux flashing tool only supports PAC packages.
+
+==== Flash to eMMC
+
+Set the board DIP switch to eMMC boot mode, then run:
+
+[source,shell]
+```sh
+sudo ./Yunji -pac /path/M2C.pac
+```
+
+TIP: After running the command, press and hold the flashing key on the board, then connect the board to the computer via a USB-A to Type-C cable. Wait for the tool to detect the board and complete flashing.
+
+==== Flash to SD Card
+
+Set the board DIP switch to SD boot mode, then run:
+
+[source,shell]
+----
+sudo ./Yunji -Application 1 -pac /path/M2C.pac
+----
+
+TIP: Note: `-Application 1` must be placed before `-pac`. After running the command, press and hold the flashing key on the board, connect the board to the computer via a USB-A to Type-C cable, and wait for flashing to complete.
 
 == Install the Driver
 
