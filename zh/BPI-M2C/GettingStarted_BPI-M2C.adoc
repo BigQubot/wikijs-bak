@@ -23,7 +23,7 @@ TIP: 更多信息请访问： link:/zh/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2
 
 - 使用 USB 转串口线（3.3V TTL，波特率=921600）连接到 BPI-M2C 的调试控制台。接线：G=GND；RX 接 BPI-M2C 的 TX ；TX 接 BPI-M2C 的 RX 。
 
-
+WARNING:  BPI-M2C 的 eMMC 中已预刷 PAC 固件。此外，eMMC 上的特定分区包含关键数据（如 NV 文件、密钥、序列号（SN）和 MAC 地址），这些数据对每块板卡都是唯一的，因此严禁在不同板卡之间互换。收到板卡后，请立即安装所需驱动并备份设备中的数据，以防数据丢失。
 
 == 安装 DPlnst 驱动
 
@@ -111,7 +111,7 @@ image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
 +
 image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
 
-== 使用 SD 卡安装镜像（方法一）
+== 将 PAC 安装到 SD -Windows
 
 使用 link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload]工具刷写pac包
 
