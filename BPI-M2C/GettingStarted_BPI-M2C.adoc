@@ -4,43 +4,20 @@ Banana Pi BPI-M2C is Banana Pi’s new generation single board computer, equippe
 
 TIP: More Infomation: link:/en/BPI-M2C/BananaPi_BPI-M2C[Banana Pi BPI-M2C]
 
-= Development
-== Prepare
+= Prepare
 
 - Prepare 8G/above TF card, USB-Serial cable, Ubuntu System.
 -  5V3A type-c adapter power supply
-- Download tool:
+- link:https://docs.banana-pi.org/en/BPI-M2C/BananaPi_BPI-M2C#_tool[Download tool]:
 * Windows: ResearchDownload
 * Linux: Yunji
 * Or an open-source flashing tool: link:https://imager.armbian.com/#downloads[Armbian Image]
 - link:/en/BPI-M2C/BananaPi_BPI-M2C#_system_image[Download the image] to be burned
 - Using your USB-Serial cable(3.3V TTL,Baud=921600) Connect to debug console on BPI-M2C G=GND; RX=BPI-M2C input; TX=BPI-M2C output0
 
-=== Linux System Flashing
+WARNING: **The BPI-M2C comes with PAC firmware pre-flashed onto its eMMC. Additionally, specific partitions on the eMMC contain critical data—such as NV files, cryptographic keys, serial numbers (SN), and MAC addresses—that are unique to each individual board; therefore, these files must not be interchanged between boards. Upon receiving your board, please install the necessary drivers immediately and back up the data stored on the device to prevent any potential loss.**
 
-WARNING: The M2C Linux flashing tool only supports PAC packages.
-
-==== Flash to eMMC
-
-Set the board DIP switch to eMMC boot mode, then run:
-
-```sh
-sudo ./Yunji -pac /path/M2C.pac
-```
-
-TIP: After running the command, press and hold the flashing key on the board, then connect the board to the computer via a USB-A to Type-C cable. Wait for the tool to detect the board and complete flashing.
-
-==== Flash to SD Card
-
-Set the board DIP switch to SD boot mode, then run:
-
-----
-sudo ./Yunji -Application 1 -pac /path/M2C.pac
-----
-
-TIP: Note: `-Application 1` must be placed before `-pac`. After running the command, press and hold the flashing key on the board, connect the board to the computer via a USB-A to Type-C cable, and wait for flashing to complete.
-
-== Install the Driver
+= Install the Driver
 
 Download the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[DPInst] driver
 
@@ -56,9 +33,75 @@ image::/bpi-m2c/bpi-m2c-install-driver_3.jpg[bpi-m2c-install-driver_3.jpg]
 +
 image::/bpi-m2c/bpi-m2c-install-driver_4.jpg[bpi-m2c-install-driver_4.jpg]
 
+= Back up files such as NV data
 
+Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
 
-== Install Image with SD-1
+WARNING: The PAC package used for backup and recovery must be exactly the same as the one used on the M2C.
+
+. Click the "Load Packet" button in the upper left corner, and select the PAC firmware file you need to flash on your computer.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. Click "Settings", then click "Main Page", and check only "FDL1" and "FDL2".
++
+image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
+
+. Click "Flash Operations", then check "Active Read Flash", "nr_fixnv1", "prodnv", and "miscdata".
++
+image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
+
+. Wait for the flashing process to complete.
++
+image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
+
+. Flashing completed.
++
+image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
+
+. The backed-up files can be found in the "ReadFlash" folder in the directory where the flashing tool is located.
++
+image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
+
+= NV Data Recovery
+
+. Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
+
+WARNING: The PAC package used for backup and recovery must be exactly the same as the one used on the M2C.
+
+. Click the "Load Packet" button in the upper left corner, and select the PAC firmware file you need to flash on your computer.
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
++
+image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
+
+. Click "Settings", then click "Main Page", and check only "FDL1", "FDL2", "NV_NR", and "ProdNV"(The corresponding file for "NV_NR" is the previously backed-up file QogirN6Pro_PS_lic_CT_POS_7885_Customer_nvitem_COM29.bin, and the corresponding image for "ProdNV" is the previously backed-up file prodnv_COM29).
++
+image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
+
+. Click "Backup", and uncheck "NV_NR", "ProdNV", and "PhaseCheck".
++
+image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
+
+. Click "Flash Operations", then check the boxes for "Active Write Flash", manually add "miscdata" and its corresponding backed-up file, and check the box for the added row. ( The corresponding file for "miscdata" is miscdata_COM29.bin backed up above.)
++
+image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
+
+. A warning will pop up stating that the IMEI has not been backed up. Click "Yes" to continue.
++
+image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
+
+. Click Start and wait for the recovery to complete.
++
+image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
+
+= Install PAC to SD - Windosws
 
 Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
@@ -93,10 +136,31 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_8.jpg[bpi-m2c-flash-sd-2_8.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_9.jpg[bpi-m2c-flash-sd-2_9.jpg]
 
+. Once the flashing process is complete, click "Pause" and disconnect the M2C from the PC.
++
 
-== Install Image with eMMC
+. Connect the power adapter to boot up the device.
 
-Use the ResearchDownload tool to flash the PAC package.
+= Install PAC to SD - Linux
+. Download the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[Yunji] archive and extract its contents. Also, download the PAC file you intend to flash.
+
+. Set the DIP switch on the M2C to the "ON" position, and insert an SD card that has been low-level formatted.
+
+. Execute the following commands (be sure to replace the placeholders with your actual file paths):
++
+```
+sudo ./Yunji -Application 1 -pac /your-actual-path/M2C.pac
+```
+
+. Hold down the programming button on the M2C, then connect the M2C to your PC using a USB-A to Type-C cable.
+
+. Wait for the flashing process to complete, then disconnect the M2C from the PC.
+
+. Connect the power adapter to boot up the device.
+
+= Install PAC with eMMC -Windows
+
+Use the link:/en/BPI-M2C/BananaPi_BPI-M2C#_tool[ResearchDownload] tool to flash the PAC package.
 
 . Download the SD image file (if it is a compressed archive, please extract it first).
 
@@ -128,7 +192,17 @@ image::/bpi-m2c/bpi-m2c-flash-emmc-2_8.jpg[bpi-m2c-flash-emmc-2_8.jpg]
 +
 image::/bpi-m2c/bpi-m2c-flash-emmc-2_9.jpg[bpi-m2c-flash-emmc-2_9.jpg]
 
-== Install Image with SD-2
+
+= Install PAC with eMMC -Windows
+
+Set the board DIP switch to eMMC boot mode, then run:
+
+```sh
+sudo ./Yunji -pac /path/M2C.pac
+```
+
+
+= Install Image with SD
 
 Use the https://imager.armbian.com/#downloads[Armbian Image] tool to flash the img image.
 
@@ -153,73 +227,9 @@ image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager5.jpg[bpi-m2c-flash-sd-2_armbia
 +
 image::/bpi-m2c/bpi-m2c-flash-sd-2_armbian_imager7.jpg[bpi-m2c-flash-sd-2_armbian_imager7.jpg]
 
-== Back up files such as NV data
+= Install Image with eMMC
 
-Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
 
-WARNING: The PAC package used for backup and recovery must be exactly the same as the one used on the M2C.
-
-. Click the "Load Packet" button in the upper left corner, and select the PAC firmware file you need to flash on your computer.
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
-
-. Click "Settings", then click "Main Page", and check only "FDL1" and "FDL2".
-+
-image::/bpi-m2c/bpi-m2c-backup_1.jpg[bpi-m2c-backup_1.jpg]
-
-. Click "Flash Operations", then check "Active Read Flash", "nr_fixnv1", "prodnv", and "miscdata".
-+
-image::/bpi-m2c/bpi-m2c-backup_2.jpg[bpi-m2c-backup_2.jpg]
-
-. Wait for the flashing process to complete.
-+
-image::/bpi-m2c/bpi-m2c-backup_3.jpg[bpi-m2c-backup_3.jpg]
-
-. Flashing completed.
-+
-image::/bpi-m2c/bpi-m2c-backup_4.jpg[bpi-m2c-backup_4.jpg]
-
-. The backed-up files can be found in the "ReadFlash" folder in the directory where the flashing tool is located.
-+
-image::/bpi-m2c/bpi-m2c-backup_5.jpg[bpi-m2c-backup_5.jpg]
-
-== NV Data Recovery
-
-. Open the link:/zh/BPI-M2C/BananaPi_BPI-M2C#_%E5%B7%A5%E5%85%B7[ResearchDownload] flashing tool.
-
-WARNING: The PAC package used for backup and recovery must be exactly the same as the one used on the M2C.
-
-. Click the "Load Packet" button in the upper left corner, and select the PAC firmware file you need to flash on your computer.
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_1.jpg[bpi-m2c-flash-sd-2_1.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_2.jpg[bpi-m2c-flash-sd-2_2.jpg]
-+
-image::/bpi-m2c/bpi-m2c-flash-sd-2_3.jpg[bpi-m2c-flash-sd-2_3.jpg]
-
-. Click "Settings", then click "Main Page", and check only "FDL1", "FDL2", "NV_NR", and "ProdNV"(The corresponding file for "NV_NR" is the previously backed-up file QogirN6Pro_PS_lic_CT_POS_7885_Customer_nvitem_COM29.bin, and the corresponding image for "ProdNV" is the previously backed-up file prodnv_COM29).
-+
-image::/bpi-m2c/bpi-m2c-recover_1.jpg[bpi-m2c-recover_1.jpg]
-
-. Click "Backup", and uncheck "NV_NR", "ProdNV", and "PhaseCheck".
-+
-image::/bpi-m2c/bpi-m2c-recover_2.jpg[bpi-m2c-recover_2.jpg]
-
-. Click "Flash Operations", then check the boxes for "Active Write Flash", manually add "miscdata" and its corresponding backed-up file, and check the box for the added row. ( The corresponding file for "miscdata" is miscdata_COM29.bin backed up above.)
-+
-image::/bpi-m2c/bpi-m2c-recover_3.jpg[bpi-m2c-recover_3.jpg]
-
-. A warning will pop up stating that the IMEI has not been backed up. Click "Yes" to continue.
-+
-image::/bpi-m2c/bpi-m2c-recover_4.jpg[bpi-m2c-recover_4.jpg]
-
-. Click Start and wait for the recovery to complete.
-+
-image::/bpi-m2c/bpi-m2c-recover_5.jpg[bpi-m2c-recover_5.jpg]
 
 == Query system information
 ```
