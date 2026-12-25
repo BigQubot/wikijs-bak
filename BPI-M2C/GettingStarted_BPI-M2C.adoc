@@ -490,11 +490,15 @@ Copying files from the development computer to the board:
 scp example.bin root@xxx.xxx.xxx.xxx:/tmp/
 ```
 
+image::/bpi-m2c/bpi-m2c-scp_1.jpg[bpi-m2c-scp_1.jpg]
+
 Copying files from the board to the development computer:
 
 ```
 scp root@xxx.xxx.xxx.xxx:/var/log/messages ./
 ```
+
+image::/bpi-m2c/bpi-m2c-scp_2.jpg[bpi-m2c-scp_2.jpg]
 
 Use the `-r` flag when copying directories.
 
