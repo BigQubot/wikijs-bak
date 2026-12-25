@@ -274,7 +274,7 @@ On a Linux host, you can use `picocom`:
 sudo picocom -b 921600 /dev/ttyUSB0
 ```
 
-Alternatively, you can use `minicom`, PuTTY, or MobaXterm; in each case, configure the settings to `921600 8N1` and ensure that hardware flow control is disabled.
+Alternatively, you can use `minicom`, `PuTTY`, or `MobaXterm`; in each case, configure the settings to `921600 8N1` and ensure that hardware flow control is disabled.
 
 == Gigabit Ethernet
 
