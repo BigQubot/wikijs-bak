@@ -507,13 +507,15 @@ image::/bpi-m2c/bpi-m2c_check_ssh_1.jpg[bpi-m2c_check_ssh_1.jpg]
 scp example.bin root@xxx.xxx.xxx.xxx:/tmp/
 ```
 
-
+image::/bpi-m2c/bpi-m2c-scp_1.jpg[bpi-m2c-scp_1.jpg]
 
 从开发板复制文件到开发电脑
 
 ```
 scp root@xxx.xxx.xxx.xxx:/var/log/messages ./
 ```
+
+image::/bpi-m2c/bpi-m2c-scp_2.jpg[bpi-m2c-scp_2.jpg]
 
 复制目录时请使用 -r 参数。
 
