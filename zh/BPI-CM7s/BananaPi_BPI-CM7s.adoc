@@ -394,6 +394,9 @@ image::/cm7s/banana_pi_bpi-cm7s_interface.jpg[banana_pi_bpi-cm7s_interface.jpg]
 |===
 ====
 == BPI-CM7s IO 底板
+
+Banana Pi BPI-CM7s-IO是适配BPI-CM7s的扩展板，尺寸为100×79×41毫米。它非常适合快速评估BPI-CM7s平台的各项功能、调试外设驱动以及开发系统原型，也可作为工业网关、边缘AI推理终端、多媒体交互设备等产品的参考硬件设计，帮助用户顺利完成从原型开发到批量部署的过渡。
+
 === 硬件规格
 CM7s-IO板是专为CM7s计算模块设计的扩展板，旨在帮助完成系统和嵌入式板开发。
 
@@ -422,25 +425,58 @@ NOTE: CM7s-IO Board 使用12V DC供电。
 
 == 软件源代码
 
+TIP: BSP 软件源代码: https://github.com/ArmSoM/manifests
+
+TIP: Armbian 软件源代码: https://github.com/armbian/build
+
+TIP: BPI-CM7s kernel 软件源代码 : https://github.com/ArmSoM/rockchip-kernel
+
+TIP: BPI-CM7s Uboot : https://github.com/ArmSoM/u-boot
+
+下载去盘
+
+谷歌云端硬盘链接，包含软件信息和硬件信息：
+
+Google driver: https://drive.google.com/drive/folders/1x2KOX1F4-DVyyV_9qfdH28PWIORcWH56
+
 == 参考资料
+== 硬件资源
 
-
-== 硬件设计资料
-
-NOTE: BPI-CM7s 原理图和位图
+NOTE: BPI-CM7s 原理图和标签图
 
 Baidu cloud： https://pan.baidu.com/s/1e7xsL6j02QiXEcFLkwm-Ug?pwd=8888 code: 8888
 
 Goolge： https://drive.google.com/drive/folders/1t0pAkywm5XZUbM7a312hLT7qeeaYeJKS?usp=sharing
 
-NOTE: BPI-CM7s DXF 文件
+NOTE: BPI-CM7s DXF 结构文件
 
 Baidu: https://pan.baidu.com/s/110AAzE2xo60vPaBtV3QXrA?pwd=8888 code: 8888 
 
 Google: https://drive.google.com/drive/folders/1DzPmE6QaA2538v9DjQEaDwbcg-67YN9-?usp=sharing
 
 
-= 镜像
+= 系统镜像
+
+== debian
+
+google drive: https://drive.google.com/drive/folders/1x2KOX1F4-DVyyV_9qfdH28PWIORcWH56
+
+== Ubuntu 22.04 LTS
+
+google dirver: https://drive.google.com/drive/folders/1x2KOX1F4-DVyyV_9qfdH28PWIORcWH56
+
+== 第三方镜像
+
+Armbian: https://armbian.com/boards/armsom-cm7s-io
+
+= 问答
+
+== Q1:该模块能否直接用5V电压供电？
+
+将稳压4.0V电源作为设计目标，而非默认采用5V电源。电源管理集成电路（PMIC）的输入电压不得超过5.5V。DC-DC输出误差、启动过冲或负载瞬变都可能使输入电压超出该限值，进而损坏PMIC。需预留电压余量，而非仅依赖标称电源额定值。
+
+
+该电源必须支持模块的3A峰值输入电流，并为载板、外设和负载瞬变预留额外余量。需检查模块输入处的电压、纹波以及启动/负载切换过冲。这些数值仅适用于模块输入端；载板直流电源插座、USB和外设电源需遵循单独的规范。请勿将12V等载板输入直接连接到模块电源引脚。
 
 
 = 样品购买
