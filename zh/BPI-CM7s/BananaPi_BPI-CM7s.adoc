@@ -70,13 +70,9 @@ image::/cm7s/banana_pi_bpi-cm7s_interface.jpg[banana_pi_bpi-cm7s_interface.jpg]
 |SPDIF_Tx x2
 |I2S x4
 |PDM x2
-.3+|Others	
-｜UART DEBUG x1
-｜FAN x1
-｜RTC x1
-.2+|其他
+.3+|其他	
 |UART DEBUG x1
-|引出风扇控制及 RTC 相关信号；风扇接口、RTC 芯片及电池接口位于 CM7s-IO 底板上。
+|扇控制与 RTC 相关信号引出；风扇插座、RTC 芯片和电池插座位于 CM7s-IO
 |====
 
 
