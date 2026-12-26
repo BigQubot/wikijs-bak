@@ -393,6 +393,30 @@ image::/cm7s/banana_pi_bpi-cm7s_interface.jpg[banana_pi_bpi-cm7s_interface.jpg]
 
 |===
 ====
+== BPI-CM7s IO 底板
+=== 硬件规格
+CM7s-IO板是专为CM7s计算模块设计的扩展板，旨在帮助完成系统和嵌入式板开发。
+
+* 1x HDMI输出, 1x Typec(DP)输出
+* 4× USB 3.0 Type-A（由 RTS5411S USB Hub 扩展，共享上行链路）
+* 支持千兆以太网 RJ45
+* 通过USB Type-C进行固件闪存和设备模式
+* GPIO：40针扩展头
+* 电源连接器：DC Barrel插孔，用于12V电源输入
+* 扩展：M.2（M键，PCIe 2.1 ×1）、microSD
+* MIPI DSI：1x 4通道MIPI DSI，支持最高4K@60fps（x4）
+* MIPI CSI0：1x 4通道MIPI CSI，每条通道最高2.5Gbps
+* MIPI CSI1：1x 2通道MIPI CSI，每条通道最高2.5Gbps
+* 其他：HPOUT,FAN,VRTC
+* 尺寸：100 x 79 x 1.6 毫米 (3.94 × 3.11 × 0.06 英寸)
+* 重量: 60g
+* 硬件接口
+
+=== BPI-CM7s IO底板硬件接口示意图：
+
+image::/cm7s/bpi-cm7s_io_baord_interace.jpg[bpi-cm7s_io_baord_interace.jpg]
+
+NOTE: CM7s-IO Board 使用12V DC供电。
 
 = 开发
 
