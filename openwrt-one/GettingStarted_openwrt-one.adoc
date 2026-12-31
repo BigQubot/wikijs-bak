@@ -94,8 +94,39 @@ Writing 22151168 byte(s) (10816 page(s)) at offset 0x00000000
 done
 ```
 
-
 TIP: link:https://www.youtube.com/shorts/BLCLpHFkNl8[Reference for video effects] 
+
+== Enable WiFi
+
+. Connect to the PC's network port using an Ethernet cable.
+
+. Open the web interface and click "Wireless" to access the wireless configuration.
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi1.jpg[banana_pi_openwrt_one_gettingstart_enablewifi1.jpg]
+
+. Click "Enable" on the interface to turn on WiFi.
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi2.jpg[banana_pi_openwrt_one_gettingstart_enablewifi2.jpg]
+
+. If you would like to change the Wi-Fi name, you can click the "Edit" button to make changes.
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi3.jpg[banana_pi_openwrt_one_gettingstart_enablewifi3.jpg]
+
+. Change the WiFi name you want under ESSID.
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi4.jpg[banana_pi_openwrt_one_gettingstart_enablewifi4.jpg]
+
+. Click Save
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi5.jpg[banana_pi_openwrt_one_gettingstart_enablewifi5.jpg]
+
+. Click "Save and Apply" on the external page.
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi6.jpg[banana_pi_openwrt_one_gettingstart_enablewifi6.jpg]
+
+. System naming successful; WiFi is now ready for use.
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi7.jpg[banana_pi_openwrt_one_gettingstart_enablewifi7.jpg]
 
 = Accessories
 
