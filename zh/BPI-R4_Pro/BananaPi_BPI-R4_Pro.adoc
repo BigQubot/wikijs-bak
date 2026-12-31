@@ -30,41 +30,37 @@ TIP: 联发科 MT7988(Filogic 880) 芯片设计: link:/zh/BPI-R4_Pro/BananaPi_BP
 
 为了满足快速发展的隧道应用需求，MT7988A配备了联发科隧道卸载处理器系统(TOPS)，有助于处理各种隧道协议。MT7988A通过精心调整的联发科TOPS ISA优化网络性能，致力于将网络传输性能提升到高级水平。
 
-== 关键参数
+== 应用场景
 
-* 联发科 MT7988A 四核 Arm Corex-A73,1.8GHz 处理器
-* 8GB DDR4 内存
-* 8GB eMMC 存储
-* 256MB SPI-NAND 存储
-* Micro SD 卡座
+- 互联网服务路由器
+- Wi-Fi 7 无线路由器
+- 4G/5G 无线路由器
+- 无线中继器
+- 家庭安防网关
+- 智能家居自动化
+- NAS 网络存储设备
+- 网络及通信应用
 
-* 1x 10G SFP WAN接口
-* 1x 10G RJ45 WAN(与10G SFP WAN复用)
-* 1x 10G SFP LAN
-* 1x 10G RJ45 LAN(与10G SFP LAN复用)
-* 4x 2.5G RJ45 LAN
-* 1x 1G RJ45 LAN
-* 1x 1G LAN(FPC 插座接口)
 
-* 2x mini PCIe 插槽，支持PCIe3.0 2lane接口，用于Wifi7网卡
-* 2个M.2 M-KEY插槽，支持NVME SSD的PCIe3.0 1lane接口（PCIe可切换到M.2 B-KEY插槽）
-* 3x M.2 B-KEY槽位，使用USB3.2接口支持3路5G模块
-* 1x USB3.2 接口
-* 1x USB2.0 接口
-* 1x USB TypeC 调试串口
-* 2x13 PIN GPIO扩展接口
+== 主要特性
 
-== 典型应用
+**BPI-R4Pro(8X)**
 
-* 互联网服务路由器
-* Wifi 7 无线路由器
-* 4G/5G 无线路由器
-* 无线/有线中继通信网关
-* 家庭安全网关
-* 智能家居控制网关
-* Nas网关
-* 网络通信应用
-* 工业控制及整合通信应用
+* MediaTek MT7988A 四核 Arm Cortex-A73，1.8GHz 处理器
+* 8GB DDR4
+* 8GB eMMC 闪存
+* 256MB SPI-NAND 闪存
+
+* 1 个 10G SFP+ WAN 接口和 1 个 10G RJ45 WAN 接口（与 10G SFP+ WAN 复用）
+* 1 个 10G SFP+ LAN 接口和 1 个 10G RJ45 LAN 接口（与 10G SFP+ LAN 复用）
+* 4 个 2.5G RJ45 LAN 接口
+* 1 个 1G RJ45 LAN 接口和 1 个 1G LAN 接口（FPC 连接器）
+
+* 2 个 miniPCIe 插槽，支持 PCIe 3.0 2 通道接口，用于 Wi-Fi 无线网卡
+* 2 个 M.2 M-KEY 插槽，支持 PCIe 3.0 1 通道接口，用于 NVME SSD 固态硬盘
+* 3 个 M.2 B-KEY 插槽，采用 USB 3.2 接口，用于 4G/5G 蜂窝通信模块
+* 1 个 USB 3.2 接口和 1 个 USB 2.0 接口
+
 
 == 快速入门
 
@@ -76,13 +72,27 @@ TIP: link:/zh/BPI-R4_Pro/TEST-R4_Pro[BPI-R4 Pro hardware test]
 
 == 硬件接口示意图
 
-image::/bpi-r4_pro/bpi-r4pro-interface-8x-top.jpg[bpi-r4pro-interface-8x-top.jpg,width=1000]
+TIP: EXT LED 连接器和 EXT SIMCard 连接器为预留功能接口。
 
-image::/bpi-r4_pro/bpi-r4pro-interface-8x-bot.jpg[bpi-r4pro-interface-8x-bot.jpg,width=1000]
+NOTE: EXT LED 连接器集成了 LED 指示灯、WPS 按键、RST 复位按键及其他功能。
 
-== BPI-R4 Pro 产品图集
+NOTE: EXT SIMCard 连接器将来自 miniPCIe 和 M.2 KEY B 插槽的 SIM 卡信号集中到该接口。
 
-link:/zh/BPI-R4_Pro/Photo_BPI-R4_Pro[Banana Pi BPI-R4 Pro 产品图]
+**BPI-R4Pro(8X)**
+
+image::/bpi-r4_pro/8x.jpg[8x.jpg, width=800px]
+image::/bpi-r4_pro/bpi-r4pro-interface-8x-bot3.jpg[bpi-r4pro-interface-8x-bot3.jpg,width=800]
+
+
+**BPI-R4Pro(4E)**
+
+image::/bpi-r4_pro/bpi-r4pro-interface-4e-top.jpg[bpi-r4pro-interface-4e-top.jpg, width=800px]
+
+image::/bpi-r4_pro/bpi-r4pro-interface-4e-bot.jpg[bpi-r4pro-interface-4e-bot.jpg, width=800px]
+
+== BPI-R4 Pro 产品照片
+
+link:/en/BPI-R4_Pro/Photo_BPI-R4_Pro[Banana Pi BPI-R4 Pro 产品照片图库]
 
 == 硬件规格
 
