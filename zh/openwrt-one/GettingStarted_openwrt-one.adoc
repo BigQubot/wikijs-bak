@@ -94,8 +94,39 @@ Writing 22151168 byte(s) (10816 page(s)) at offset 0x00000000
 done
 ```
 
-
 TIP: link:https://www.youtube.com/shorts/BLCLpHFkNl8[视频效果参考] 
+
+== 打开 WiFi
+
+. 使用以太网线连接至电脑的网络端口。
+
+. 打开网页界面，点击“无线”以进入无线配置页面。
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi1.jpg[banana_pi_openwrt_one_gettingstart_enablewifi1.jpg]
+
+. 在界面上点击“启用”以开启 WiFi。
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi2.jpg[banana_pi_openwrt_one_gettingstart_enablewifi2.jpg]
+
+. 如果您想更改 Wi-Fi 名称，可以点击“编辑”按钮进行修改。
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi3.jpg[banana_pi_openwrt_one_gettingstart_enablewifi3.jpg]
+
+. 在 ESSID 下方修改您想要的 WiFi 名称。
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi4.jpg[banana_pi_openwrt_one_gettingstart_enablewifi4.jpg]
+
+. 点击“保存”
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi5.jpg[banana_pi_openwrt_one_gettingstart_enablewifi5.jpg]
+
+. 在外部页面上点击“保存并应用”。
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi6.jpg[banana_pi_openwrt_one_gettingstart_enablewifi6.jpg]
+
+. 系统 WiFi 命名成功；WiFi 现已可供使用。
++
+image::/openwrt-one/gettingstart/banana_pi_openwrt_one_gettingstart_enablewifi7.jpg[banana_pi_openwrt_one_gettingstart_enablewifi7.jpg]
 
 = 配件
 
